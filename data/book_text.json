@@ -1,0 +1,2354 @@
+{
+  "title": "Magic Tree House Fact Tracker: Pirates",
+  "authors": [
+    "Will Osborne",
+    "Mary Pope Osborne"
+  ],
+  "illustrator": "Sal Murdocca",
+  "total_pages": 113,
+  "pages": [
+    {
+      "book_page": 1,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "front_matter",
+      "headings": [
+        "A Note from Mary Pope Osborne About the MAGIC TREE HOUSE® FACT TRACKERS"
+      ],
+      "body_paragraphs": [
+        "When I write Magic Tree House® adventures, I love including facts about the times and places Jack and Annie visit. But when readers finish these adventures, I want them to learn even more. So that’s why we write a series of nonfiction books that are companions to the fiction titles in the Magic Tree House® series. We call these books Fact Trackers because we love to track the facts! Whether we’re researching dinosaurs, pyramids, Pilgrims, sea monsters, or cobras, we’re always amazed at how wondrous and surprising the real world is. We want you to experience the same wonder we do—so get out your pencils and notebooks and hit the trail with us. You can be a Magic Tree House® Fact Tracker, too!",
+        "Mary Pope Osborne"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Series logo featuring a magnifying glass over the 'T' in 'MAGIC TREE HOUSE®' above a dark banner reading 'FACT TRACKERS', and Mary Pope Osborne's handwritten signature at the bottom.",
+      "pdf_page": 1,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p001.png"
+    },
+    {
+      "book_page": 2,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "front_matter",
+      "headings": [
+        "Here’s what kids, parents, and teachers have to say about the Magic Tree House® Fact Trackers:"
+      ],
+      "body_paragraphs": [
+        "“They are so good. I can’t wait for the next one. All I can say for now is prepare to be amazed!” —Alexander N.",
+        "“I have read every Magic Tree House book there is. The [Fact Trackers] are a thrilling way to get more information about the special events in the story.” —John R.",
+        "“These are fascinating nonfiction books that enhance the magical time-traveling adventures of Jack and Annie. I love these books, especially *American Revolution*. I was learning so much, and I didn’t even know it!” —Tori Beth S.",
+        "“[They] are an excellent ‘behind-the-scenes’ look at what the [Magic Tree House fiction] has started in your imagination! You can’t buy one without the other; they are such a complement to one another.” —Erika N., mom",
+        "“Magic Tree House [Fact Trackers] took my children on a journey from Frog Creek, Pennsylvania, to so many significant historical events! The detailed manuals are a remarkable addition to the classic fiction Magic Tree House books we adore!” —Jenny S., mom",
+        "“[They] are very useful tools in my classroom, as they allow for students to be part of the planning process. Together, we find facts in the [Fact Trackers] to extend the learning introduced in the fictional companions. Researching and planning classroom activities, such as our class Olympics based on facts found in *Ancient Greece and the Olympics*, help create a genuine love for learning!” —Paula H., teacher"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 2,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p002.png"
+    },
+    {
+      "book_page": 3,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "title_page",
+      "headings": [
+        "MAGIC TREE HOUSE® FACT TRACKER",
+        "Pirates",
+        "A NONFICTION COMPANION TO MAGIC TREE HOUSE #4: Pirates Past Noon"
+      ],
+      "body_paragraphs": [
+        "BY WILL OSBORNE AND MARY POPE OSBORNE",
+        "ILLUSTRATED BY SAL MURDOCCA",
+        "A STEPPING STONE BOOK™",
+        "Random House New York"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Title page featuring the Magic Tree House Fact Tracker logo with a magnifying glass and oak leaves at the top, a black-and-white line illustration of a tall-masted pirate sailing ship flying a skull-and-crossbones flag on choppy waves with clouds and seabirds in the center, and the Random House house colophon between 'Random House' and 'New York' at the bottom.",
+      "pdf_page": 3,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p003.png"
+    },
+    {
+      "book_page": 4,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "copyright",
+      "headings": [],
+      "body_paragraphs": [
+        "Text copyright © 2001 by Will Osborne and Mary Pope Osborne\nInterior illustrations copyright © 2001 by Sal Murdocca\nCover photograph copyright © Dorling Kindersley",
+        "All rights reserved. Published in the United States by Random House Children’s Books, a division of Penguin Random House LLC, New York. Originally published by Random House Children’s Books, New York, in 2001.",
+        "Random House and the colophon are registered trademarks and A Stepping Stone Book and the colophon are trademarks of Penguin Random House LLC.\nMagic Tree House is a registered trademark of Mary Pope Osborne; used under license.",
+        "The Magic Tree House Fact Tracker series was formerly known as the Magic Tree House Research Guide series.",
+        "Visit us on the Web!\nSteppingStonesBooks.com\nrandomhousekids.com",
+        "Educators and librarians, for a variety of teaching tools, visit us at RHTeachersLibrarians.com",
+        "*Library of Congress Cataloging-in-Publication Data*\nOsborne, Will.\nPirates : a nonfiction companion to Magic Tree House #4, Pirates Past Noon / by Will Osborne and Mary Pope Osborne ; illustrated by Sal Murdocca.\np. cm. — (Magic tree house fact tracker)\n“A stepping stone book.”\nIncludes index.\nISBN 978-0-375-80299-7 (trade) — ISBN 978-0-375-90299-4 (lib. bdg.) — ISBN 978-0-307-97516-4 (ebook)\n1. Pirates—Juvenile literature. I. Osborne, Mary Pope. II. Murdocca, Sal, ill. III. Osborne, Mary Pope. Pirates past noon. IV. Title. V. Series.\nG535.O79 2011 910.4'5—dc22 2011005983",
+        "Printed in the United States of America\n43 42 41 40 39 38 37 36 35",
+        "This book has been officially leveled by using the F&P Text Level Gradient™ Leveling System.",
+        "Random House Children’s Books supports the First Amendment and celebrates the right to read."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 4,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p004.png"
+    },
+    {
+      "book_page": 5,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "dedication",
+      "headings": [
+        "*For Terry and Gina King*"
+      ],
+      "body_paragraphs": [
+        "Historical Consultant:\nDR. DAVID STARKEY, Department of History, University of Hull, Hull, United Kingdom",
+        "Education Consultant:\nMELINDA MURPHY, Media Specialist, Reed Elementary School, Cypress Fairbanks Independent School District, Houston, Texas",
+        "We would also like to thank Paul Coughlin for his ongoing photographic contribution to the series; Donna Williams of the Pennsylvania Historical and Museum Commission for her assistance on board the U.S. brig *Niagara*; and, again, our wonderful, creative team at Random House: Joanne Yates, Diane Landolf, Cathy Goldsmith, Mallory Loehr, and, always and especially, our editor, Shana Corey."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 5,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p005.png"
+    },
+    {
+      "book_page": 6,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "blank",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Blank verso page.",
+      "pdf_page": 6,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p006.png"
+    },
+    {
+      "book_page": 7,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "half_title",
+      "headings": [
+        "PIRATES"
+      ],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small black-and-white icon of two crossed cutlasses centered above the heading 'PIRATES'.",
+      "pdf_page": 7,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p007.png"
+    },
+    {
+      "book_page": 8,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "blank",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Blank verso page.",
+      "pdf_page": 8,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p008.png"
+    },
+    {
+      "book_page": 9,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "contents",
+      "headings": [
+        "Contents"
+      ],
+      "body_paragraphs": [
+        "1. The First Pirates — 13",
+        "2. New World Pirates — 27",
+        "3. The Golden Age of Pirates — 37",
+        "4. Pirate Ships — 55",
+        "5. A Pirate’s Life — 65",
+        "6. Pirate Treasure — 77",
+        "7. Pirate Attack! — 87",
+        "8. Piracy After the Golden Age — 101",
+        "Doing More Research — 106",
+        "Index — 114"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small black-and-white icon of two crossed cutlasses centered above the heading 'Contents'.",
+      "pdf_page": 9,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p009.png"
+    },
+    {
+      "book_page": 10,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "letter",
+      "headings": [
+        "Dear Readers,"
+      ],
+      "body_paragraphs": [
+        "Our adventure with Captain Bones in *Pirates Past Noon* was really exciting—and scary! We were very happy to get back home to Frog Creek. But once we were home, we started to wonder about a lot of things.",
+        "Why did people become pirates? What was it like to live on a sailing ship? Were there any women pirates? Is any pirate treasure still buried today?",
+        "We definitely didn’t want to go back and ask Captain Bones! So we became fact trackers.",
+        "We went to the library. We found books about pirates and sailing ships. We learned"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Handwritten-style letter presented on a spiral-bound notebook page. Below the notebook are two small black-and-white spot illustrations: an open book on the left and a museum building with a 'MUSEUM' banner on the right.",
+      "pdf_page": 11,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p010.png"
+    },
+    {
+      "book_page": 11,
+      "printed_folio": null,
+      "chapter": "Front Matter",
+      "page_type": "letter",
+      "headings": [],
+      "body_paragraphs": [
+        "that there have been pirates for thousands of years! Then we checked the Internet. We found pictures of pirate flags and stories about famous pirates throughout history. We took lots of notes and drew pictures of the ships and flags. We also found some cool DVDs that helped us learn even more.",
+        "In this book, we’re going to share the facts with you. So get your notebook, get your backpack, and get ready to sail away into the exciting world of pirates!",
+        "Jack\nAnnie"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Continuation of the handwritten-style letter on a spiral-bound notebook page. In the lower right corner of the notebook page is a black-and-white illustration of Annie and Jack standing side by side wearing backpacks and cameras, with Jack holding a pencil and notebook. Below the notebook are two small spot illustrations: a desktop computer on the left and a DVD disc on the right.",
+      "pdf_page": 10,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p011.png"
+    },
+    {
+      "book_page": 12,
+      "printed_folio": null,
+      "chapter": "1. The First Pirates",
+      "page_type": "illustration",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page black-and-white illustration of four stereotypical pirates gathered around an overflowing open treasure chest, money bags, and wooden barrels. In the foreground, a mustachioed pirate with a wooden peg leg sits on a barrel holding a pistol and resting his hand on a sword. Behind him stand three pirates: one holding a musket and sword, a bearded pirate with an eyepatch and tricorn hat waving a cutlass and holding a tankard, and another pirate in a headscarf and long coat holding a tankard.",
+      "pdf_page": 12,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p012.png"
+    },
+    {
+      "book_page": 13,
+      "printed_folio": 13,
+      "chapter": "1. The First Pirates",
+      "page_type": "chapter_start",
+      "headings": [
+        "1",
+        "The First Pirates"
+      ],
+      "body_paragraphs": [
+        "For as long as there have been ships sailing the seas, there have been pirates.",
+        "Pirates are sea robbers. They attack ships on the water and towns along seacoasts.",
+        "There are many pirate legends and stories. The most famous are about pirates who lived over two hundred years ago. The pirates in these tales lead exciting lives. They obey no laws. They find buried"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small black-and-white icon of two crossed cutlasses beneath the chapter number '1' and above the chapter title 'The First Pirates'.",
+      "pdf_page": 13,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p013.png"
+    },
+    {
+      "book_page": 14,
+      "printed_folio": 14,
+      "chapter": "1. The First Pirates",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "treasure. They sing songs about their daring deeds.",
+        "The truth is that most real-life pirates of long ago led miserable lives. They spent long, boring days on the water. They ate rotten food. They caught terrible diseases. Many died in sea battles and shipwrecks.",
+        "Pirates were outlaws. They lived in fear of being caught and punished for their crimes. Most often, the punishment for being a pirate was death.",
+        "Still, thousands of people over the years chose to become pi-"
+      ],
+      "sidebars": [
+        "Jack: The word pirate comes from the Greek word *peirates*, which means “attacker.”"
+      ],
+      "captions": [
+        "Thousands of pirates were hanged for their crimes at sea."
+      ],
+      "illustration_notes": "Top left margin features a small portrait of Jack above his margin note. Lower left features a historical engraving of a pirate standing on a scaffold beneath a gallows noose surrounded by officials and spectators, with a handwritten-style caption below.",
+      "pdf_page": 14,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p014.png"
+    },
+    {
+      "book_page": 15,
+      "printed_folio": 15,
+      "chapter": "1. The First Pirates",
+      "page_type": "body",
+      "headings": [
+        "Greek Pirates"
+      ],
+      "body_paragraphs": [
+        "rates. Searching for treasure, they jumped aboard ships and set out on the open seas.",
+        "Some of the first pirates we know about lived nearly 3,000 years ago. They robbed trading ships sailing along the coast of ancient Greece (see map on page 24).",
+        "These ancient Greek pirates hid on islands near the shore. When a trading ship passed by, they rowed out and surprised the sailors. The pirates stole the ship’s goods. They might also kidnap the sailors and take over the ship.",
+        "A Greek myth tells about pirates who kidnap the god Dionysus (DY-uh-NY-sus). Dionysus is the god of wine and"
+      ],
+      "sidebars": [
+        "Annie: Trading ships carry goods and passengers back and forth between countries.",
+        "Jack: A myth is a story or legend that usually features heroes or gods."
+      ],
+      "captions": [],
+      "illustration_notes": "Right margin features small portraits of Annie (upper right) and Jack (lower right) above their respective margin notes.",
+      "pdf_page": 15,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p015.png"
+    },
+    {
+      "book_page": 16,
+      "printed_folio": 16,
+      "chapter": "1. The First Pirates",
+      "page_type": "body",
+      "headings": [
+        "Roman Pirates"
+      ],
+      "body_paragraphs": [
+        "celebration. In the myth, Dionysus turns into a lion. The pirates jump into the sea. Dionysus changes them all into dolphins.",
+        "Pirates were also a problem in ancient Rome. Thousands of pirates attacked ships carrying goods to and from Roman ports. These pirates even had their own pirate nation. It was on the coast of what is now Turkey.",
+        "The great Roman leader Julius Caesar (SEE-zur) was captured by pirates when he was a young man. The pirates held Caesar prisoner for over a"
+      ],
+      "sidebars": [
+        "Annie: A port is a town or city where ships can load and unload their goods."
+      ],
+      "captions": [
+        "Julius Caesar"
+      ],
+      "illustration_notes": "Left margin features a small portrait of Annie above her margin note. Lower right features an oval engraving portrait of Julius Caesar wearing a laurel wreath and toga, with a boxed caption reading 'Julius Caesar' below.",
+      "pdf_page": 17,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p016.png"
+    },
+    {
+      "book_page": 17,
+      "printed_folio": 17,
+      "chapter": "1. The First Pirates",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "month. They let him go only after his father sent them money.",
+        "After he was rescued, Caesar led a fleet of ships to find the pirates. When the pirates were caught, Caesar had them all killed.",
+        "In 67 B.C., a Roman general named Pompey (POM-pee) led a war against all the pirates of ancient Rome. The Roman navy attacked the pirates’ ships at sea. The Roman army attacked the pirates’ camps on land. Over 3,000 pirates were captured or killed."
+      ],
+      "sidebars": [
+        "Jack: A fleet is a group of ships with one commander.",
+        "Annie: Oh, wow! Pompey’s son later became a pirate himself!"
+      ],
+      "captions": [
+        "Pompey",
+        "Pompey became known as Pompey the Great."
+      ],
+      "illustration_notes": "Right margin features small portraits of Jack (upper right) and Annie (middle right) above their respective margin notes. Lower left features an engraved classical bust of the Roman general Pompey with a boxed label 'Pompey' below, and a handwritten-style callout with an arrow pointing to the bust reading 'Pompey became known as Pompey the Great.'",
+      "pdf_page": 16,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p017.png"
+    },
+    {
+      "book_page": 18,
+      "printed_folio": null,
+      "chapter": "1. The First Pirates",
+      "page_type": "body",
+      "headings": [
+        "Pirates from the North"
+      ],
+      "body_paragraphs": [
+        "Around 700 A.D., Viking pirates began attacking villages along the coasts of Europe.",
+        "The Vikings came from Norway, Sweden, and Denmark. The word *Viking* means “sea raider” in the Norse language.",
+        "The Vikings were good sailors and shipbuilders. Their ships were called *longboats*. Longboats were very fast. They usually had a single sail and many oars. There was often a dragon’s head carved on the front."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Lower half of the page features the left half of a two-page black-and-white spread showing fierce bearded Viking warriors wearing helmets and carrying round shields and a war hammer charging ashore by the sea.",
+      "pdf_page": 19,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p018.png"
+    },
+    {
+      "book_page": 19,
+      "printed_folio": null,
+      "chapter": "1. The First Pirates",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "When Vikings attacked a village, they raced off their longboats screaming and waving swords and battle axes. They robbed homes and churches. They stole treasure and took captives.",
+        "For 400 years, Vikings raided villages in western Europe, Russia, and the Middle East. In spite of their fierce ways, many Vikings settled in the lands they invaded. They built homes. They farmed the land and raised families."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Lower half of the page features the right half of a two-page black-and-white spread showing three Viking longboats with dragon-head prows and oars on the water and shore, while Viking raiders wave swords and battle axes as they rush up the beach.",
+      "pdf_page": 18,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p019.png"
+    },
+    {
+      "book_page": 20,
+      "printed_folio": null,
+      "chapter": "1. The First Pirates",
+      "page_type": "body",
+      "headings": [
+        "The Barbary Corsairs"
+      ],
+      "body_paragraphs": [
+        "Another group of sea raiders who began attacking ships during the Middle Ages was the *Barbary corsairs* (BAR-buh-ree kor-SAIRZ).",
+        "The Barbary corsairs were seamen from the northern coast of Africa. They lived in countries called the *Barbary States*.",
+        "The Barbary corsairs were more interested in capturing people than in"
+      ],
+      "sidebars": [
+        "Jack: The Middle Ages was the time between about 450 and 1500 A.D.",
+        "Annie: Corsair is the French word for “pirate.”"
+      ],
+      "captions": [
+        "Barbary corsair"
+      ],
+      "illustration_notes": "Left margin features small portraits of Jack (top left) and Annie (middle left) above their respective margin notes. Lower right features a historical engraving of a bearded Barbary corsair wearing a turban and sash, crouching on a ship's deck while holding a battle axe in one hand and aiming a flintlock pistol with the other, with a boxed label 'Barbary corsair' in the upper left corner of the image.",
+      "pdf_page": 20,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p020.png"
+    },
+    {
+      "book_page": 21,
+      "printed_folio": null,
+      "chapter": "1. The First Pirates",
+      "page_type": "body",
+      "headings": [
+        "Pirates of the Far East"
+      ],
+      "body_paragraphs": [
+        "stealing treasure. They held their captives prisoner until a ransom was paid. If no one paid the ransom, they sometimes sold their captives as slaves.",
+        "From earliest times, pirates also roamed the seas of the Far East. They raided ships and coastal towns of China, Japan, Borneo, and the Spice Islands."
+      ],
+      "sidebars": [
+        "Jack: Chinese wooden sailing ships were called junks."
+      ],
+      "captions": [],
+      "illustration_notes": "Lower left features a black-and-white photograph of a traditional Chinese wooden sailing ship (junk) with ribbed sails. Lower right features a small portrait of Jack above his handwritten-style note.",
+      "pdf_page": 21,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p021.png"
+    },
+    {
+      "book_page": 22,
+      "printed_folio": 22,
+      "chapter": "1. The First Pirates",
+      "page_type": "body",
+      "headings": [],
+      "body_paragraphs": [
+        "In the 1600s, a pirate named Cheng Chih-lung sailed the South China Sea with over 1,000 pirate ships. Later, a Chinese woman named Cheng I Sao led over 70,000 men and women sailors in pirate raids!",
+        "Until the end of the 1400s, pirates mostly roamed the seas near Europe, Africa, and the Far East. But after 1492, pirates discovered a whole new world of ships to attack and rob."
+      ],
+      "sidebars": [
+        "Annie: The ancient Chinese invented the compass, an instrument that helped sailors figure out where they were going."
+      ],
+      "captions": [],
+      "illustration_notes": "Center of the page features a black-and-white illustration of a traditional Chinese compass, with a small portrait of Annie on the left above her handwritten-style fact note.",
+      "pdf_page": 22,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p022.png"
+    },
+    {
+      "book_page": 23,
+      "printed_folio": null,
+      "chapter": "1. The First Pirates",
+      "page_type": "transition",
+      "headings": [
+        "Early Pirates"
+      ],
+      "body_paragraphs": [
+        "Greek pirates\nRoman pirates\nVikings\nBarbary corsairs\nAsian pirates",
+        "Turn the page to see the world of early pirates."
+      ],
+      "sidebars": [],
+      "captions": [
+        "This way"
+      ],
+      "illustration_notes": "Handwritten-style list of early pirates at top left. Lower half features a black-and-white illustration of Jack and Annie dressed in pirate costumes (bandana, tricorn hat, vests, and buckled shoes) carrying a large horizontal anchor pointing to the right, with the words 'This way' written along the shaft of the anchor.",
+      "pdf_page": 23,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p023.png"
+    },
+    {
+      "book_page": 24,
+      "printed_folio": null,
+      "chapter": "1. The First Pirates",
+      "page_type": "map_timeline",
+      "headings": [
+        "Time Line"
+      ],
+      "body_paragraphs": [],
+      "sidebars": [
+        "★ 1492 A.D.—Columbus lands on San Salvador Island in Western Hemisphere"
+      ],
+      "captions": [
+        "North America",
+        "Atlantic Ocean",
+        "South America",
+        "Africa",
+        "Greek pirates",
+        "Roman pirates",
+        "1000 B.C.",
+        "800 B.C.",
+        "100 B.C.",
+        "400 A.D."
+      ],
+      "illustration_notes": "Left half of a two-page illustrated world map and timeline bordered by twisted nautical rope. Shows North America, South America, the Atlantic Ocean, and western Africa, with a star marking San Salvador Island in the Caribbean and a dashed line to the 1492 Columbus callout box, plus small pirate ships near Europe and Africa. Below is a banner reading 'Time Line' over the left half of a chart marking 'Greek pirates' and 'Roman pirates' with dates 1000 B.C., 800 B.C., 100 B.C., and 400 A.D.",
+      "pdf_page": 24,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p024.png"
+    },
+    {
+      "book_page": 25,
+      "printed_folio": null,
+      "chapter": "1. The First Pirates",
+      "page_type": "map_timeline",
+      "headings": [
+        "all dates are approximate"
+      ],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [
+        "Europe",
+        "Mediterranean Sea",
+        "Asia",
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Australia",
+        "Far East pirates",
+        "Barbary corsairs",
+        "Vikings",
+        "700 A.D.",
+        "1000 A.D.",
+        "1500 A.D.",
+        "2000 A.D."
+      ],
+      "illustration_notes": "Right half of a two-page illustrated world map and timeline bordered by twisted nautical rope. Shows Europe, the Mediterranean Sea, Asia, the Indian Ocean, the Pacific Ocean, and Australia, with a small Chinese junk off the coast of Asia. Below is a banner reading 'all dates are approximate' over the right half of the timeline chart marking 'Far East pirates', 'Barbary corsairs', and 'Vikings' with small ship illustrations and dates 700 A.D., 1000 A.D., 1500 A.D., and 2000 A.D.",
+      "pdf_page": 25,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p025.png"
+    },
+    {
+      "book_page": 26,
+      "printed_folio": null,
+      "chapter": "2. New World Pirates",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page illustration (spread continues onto page 27) of Christopher Columbus standing on the deck of a ship behind a wooden railing, wearing a fur-trimmed cloak and cap, holding a rolled scroll/map in his right hand and pointing forward with his left hand. A crew member stands to the right, with masts, rigging, a hanging lantern, and clouds behind them.",
+      "pdf_page": 26,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p026.png"
+    },
+    {
+      "book_page": 27,
+      "printed_folio": "27",
+      "chapter": "2. New World Pirates",
+      "page_type": "chapter_start",
+      "headings": [
+        "2",
+        "New World Pirates"
+      ],
+      "body_paragraphs": [
+        "In 1492, an explorer named Christopher Columbus made a sea voyage that changed the history of the world.",
+        "Columbus was hired by the king and queen of Spain. They wanted him to find a new way to get to the continent of Asia.",
+        "Columbus never found a new way to Asia. Instead, he landed on an island in the Caribbean (kar-uh-BEE-un) Sea.",
+        "The island was in a part of the world"
+      ],
+      "sidebars": [
+        "Annie: A voyage (VOI-ij) is a long trip on a ship."
+      ],
+      "captions": [],
+      "illustration_notes": "Continuation of ship's sail and clouds from page 26 at top; crossed swords icon beneath chapter number 2; small portrait of Annie in the right margin above her sidebar note.",
+      "pdf_page": 27,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p027.png"
+    },
+    {
+      "book_page": 28,
+      "printed_folio": null,
+      "chapter": "2. New World Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "that people in Europe did not know about. It is the area we now call the *Western Hemisphere*. In Columbus's time, it became known as the *New World*."
+      ],
+      "sidebars": [
+        "Jack: The Western Hemisphere is the half of the earth that includes North, Central, and South America.",
+        "Annie: Native Americans lived here for thousands of years before Columbus."
+      ],
+      "captions": [],
+      "illustration_notes": "Illustration of a large globe showing the Western Hemisphere (North, Central, and South America). Jack stands in front of the left side of the globe holding a book and wearing glasses, a backpack, and a camera while waving. Annie stands on a ladder behind the right side of the globe pointing toward Central and South America. Cloud-shaped speech bubbles appear above Jack and Annie.",
+      "pdf_page": 29,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p028.png"
+    },
+    {
+      "book_page": 29,
+      "printed_folio": "29",
+      "chapter": "2. New World Pirates",
+      "page_type": "text_with_sidebar",
+      "headings": [
+        "Buccaneers"
+      ],
+      "body_paragraphs": [
+        "After Columbus's voyage, Spanish explorers took over large areas of Central and South America. They destroyed the civilizations of the Native Americans. They stole their gold and silver. They stole their jewelry and precious stones.",
+        "The Spanish loaded their stolen goods onto treasure ships. These ships were great targets for pirates.",
+        "Some of the pirates who attacked Spanish treasure ships were called *buccaneers* (buk-uh-NEERZ).",
+        "Buccaneers were mostly outlaws from England, Holland, and France. In the 1600s, they settled on several islands in the Caribbean."
+      ],
+      "sidebars": [
+        "Jack: A civilization is a group of people with an advanced way of life that includes science, art, and, most often, writing."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Jack in the right margin above his sidebar note.",
+      "pdf_page": 28,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p029.png"
+    },
+    {
+      "book_page": 30,
+      "printed_folio": "30",
+      "chapter": "2. New World Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "Buccaneers lived in camps. They hunted cattle and wild pigs on their islands. They learned from Native Americans how to cook meat on grills called *boucans* (BOO-kahnz). For this reason, they became known as \"boucaniers,\" or \"buccaneers.\"",
+        "Spain ruled the islands where the buccaneers lived. In the 1630s, Spanish rulers decided to drive them off the islands. The buccaneers were furious. They became pirates."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Bottom half illustration (spread continues onto page 31) showing three buccaneers paddling a wooden canoe across the water with distant islands and clouds in the background.",
+      "pdf_page": 31,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p030.png"
+    },
+    {
+      "book_page": 31,
+      "printed_folio": null,
+      "chapter": "2. New World Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "Buccaneers began attacking Spanish ships that sailed close to their islands. They would row out in canoes and attack a ship with guns, knives, and axes. Then they would steal the ship's treasure."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Continuation of the canoe spread from page 30, showing five buccaneers paddling the front of the canoe toward a large multi-masted Spanish treasure ship sailing on the open sea under clouds with seabirds.",
+      "pdf_page": 30,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p031.png"
+    },
+    {
+      "book_page": 32,
+      "printed_folio": null,
+      "chapter": "2. New World Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [
+        "Privateers"
+      ],
+      "body_paragraphs": [
+        "A special kind of sea raider was called a *privateer* (pry-vuh-TEER). Privateers worked for a government. They had permission to attack ships that belonged to a country's enemies.",
+        "Privateers took treasure from the ships they attacked and kept it for themselves."
+      ],
+      "sidebars": [
+        "Annie: The government papers that gave permission to privateers were called letters of marque (MARK)."
+      ],
+      "captions": [],
+      "illustration_notes": "Small portrait of Annie next to her sidebar note. Bottom half illustration (spread continues onto page 33) showing a mustached privateer in Renaissance armor/doublet reaching out his left hand to receive a rolled scroll (letter of marque) handed from across the gutter.",
+      "pdf_page": 32,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p032.png"
+    },
+    {
+      "book_page": 33,
+      "printed_folio": null,
+      "chapter": "2. New World Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "Sometimes they gave part of their stolen treasure to the rulers who hired them.",
+        "In the 1600s, the rulers of many countries wanted a share of Spain's New World riches. They often hired privateers to attack Spanish ships and towns.",
+        "To their own countries, privateers were heroes. To their enemies, they were simply pirates."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Continuation of spread from page 32: a bearded European king in royal robes, feathered hat, and jeweled chain holding a scepter in his left hand and handing a rolled scroll (letter of marque) with his right hand toward the privateer on page 32; a courtier stands at the far right.",
+      "pdf_page": 33,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p033.png"
+    },
+    {
+      "book_page": 34,
+      "printed_folio": "34",
+      "chapter": "2. New World Pirates",
+      "page_type": "sidebar_feature",
+      "headings": [
+        "How to Be a Buccaneer"
+      ],
+      "body_paragraphs": [
+        "Buccaneers were famous for their dirty, stinky ways. Here's how to become a buccaneer:",
+        "1. *Don't bathe or change clothes!*",
+        "Buccaneers didn't wash for months at a time. They made their clothes from animal skins and dressed in the same clothes every day—until they wore out!"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Rope-bordered feature spread (continues on page 35) with scroll banner heading 'How to Be a Buccaneer'. Bottom illustration shows Annie holding her nose and waving away the smell while Jack stands barefoot dressed as a ragged, dirty buccaneer in a bandana and torn clothes.",
+      "pdf_page": 35,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p034.png"
+    },
+    {
+      "book_page": 35,
+      "printed_folio": null,
+      "chapter": "2. New World Pirates",
+      "page_type": "sidebar_feature",
+      "headings": [],
+      "body_paragraphs": [
+        "2. *Don't wear shoes!*",
+        "Buccaneers almost always went barefoot, even when they attacked a ship.",
+        "3. *Have a barbecue!*",
+        "Ships from all over the world stopped at the buccaneers' islands for hides, water, and supplies. The sailors often enjoyed the meat the buccaneers grilled on their boucans."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Continuation of the rope-bordered 'How to Be a Buccaneer' feature from page 34. Top illustration shows barefoot Annie tossing shoes into a trash can while barefoot Jack (in buccaneer clothes) walks toward the trash can carrying clothes/shoes. Bottom illustration shows Annie and Jack kneeling by a smoking campfire roasting meat on sticks.",
+      "pdf_page": 34,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p035.png"
+    },
+    {
+      "book_page": 36,
+      "printed_folio": null,
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page illustration (spread continues onto page 37) showing a pirate seen from behind standing at the wooden railing of a ship, wearing a striped headscarf, earring, and sash, holding a drawn cutlass in his right hand as he looks out at three tall sailing ships flying British flags on the open sea.",
+      "pdf_page": 37,
+      "swapped": true,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p036.png"
+    },
+    {
+      "book_page": 37,
+      "printed_folio": "37",
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "chapter_start",
+      "headings": [
+        "3",
+        "The Golden Age of Pirates"
+      ],
+      "body_paragraphs": [
+        "The late 1600s and early 1700s are known as *the Golden Age of Pirates*.",
+        "During the Golden Age, governments hired more and more privateers to attack enemy ships. Buccaneers robbed each other, as well as the Spanish. The Barbary corsairs continued to raid ships all over the Mediterranean Sea. And as colonies were established in North America, pirates of all"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Continuation of ship's rigging, clouds, and ship rail from page 36 along the left edge and top; crossed swords icon beneath chapter number 3.",
+      "pdf_page": 36,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p037.png"
+    },
+    {
+      "book_page": 38,
+      "printed_folio": "38",
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "text_only",
+      "headings": [],
+      "body_paragraphs": [
+        "kinds attacked the ships that traded with them.",
+        "The seas became so dangerous that many countries began to crack down on piracy. They passed strict laws against pirates and anyone who traded with them. They sent warships to hunt pirates down.",
+        "Hundreds of pirates were killed in battle. Others were put on trial and hanged for their crimes.",
+        "In the 1720s, the Golden Age of Pirates came to an end. But by then, a handful of pirates had become timeless legends."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 39,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p038.png"
+    },
+    {
+      "book_page": 39,
+      "printed_folio": null,
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "section_title",
+      "headings": [
+        "Jack and Annie's Gallery of Pirates"
+      ],
+      "body_paragraphs": [
+        "Including tales and drawings of the most famous pirates of all time"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Illustrated cover of an old bound book/album titled 'Jack and Annie's Gallery of Pirates' with a crossed cutlasses motif and subtitle 'Including tales and drawings of the most famous pirates of all time'.",
+      "pdf_page": 38,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p039.png"
+    },
+    {
+      "book_page": 40,
+      "printed_folio": null,
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page illustration inside the 'Gallery of Pirates' open-book border showing Queen Elizabeth I in an ornate ruffed gown knighting a kneeling Sir Francis Drake with a sword, surrounded by courtiers in a stone palace hall, with a large treasure chest and sack of treasure in the foreground.",
+      "pdf_page": 40,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p040.png"
+    },
+    {
+      "book_page": 41,
+      "printed_folio": "41",
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "text_only",
+      "headings": [
+        "Sir Francis Drake"
+      ],
+      "body_paragraphs": [
+        "Sir Francis Drake was an English explorer, privateer, and pirate. He was also the first Englishman to sail around the world.",
+        "When Drake was a young man, a ship he was on was attacked by the Spanish. Many of his friends were killed. For the rest of his life, Drake hated the Spanish.",
+        "In 1577, Drake began his voyage around the world. Along the way, he attacked many Spanish ships and towns. The voyage took three years. Drake returned with a ship filled with treasure.",
+        "Drake was knighted by Queen Elizabeth I. Privateers like Sir Francis Drake became known as the Sea Dogs of Queen Elizabeth. They were heroes in England. But the Spanish thought they were evil pirates."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Framed within the 'Gallery of Pirates' open-book page border.",
+      "pdf_page": 41,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p041.png"
+    },
+    {
+      "book_page": 42,
+      "printed_folio": "42",
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [
+        "Henry Morgan"
+      ],
+      "body_paragraphs": [
+        "Henry Morgan was a famous buccaneer. He lived on the island of Jamaica in the Caribbean.",
+        "Jamaica was ruled by England. In the 1660s, the Spanish tried to take over Jamaica. The governor of Jamaica gave Morgan and other buccaneers permission to attack Spanish ships and towns.",
+        "Morgan led many attacks against the"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Top half illustration (spread continues onto page 43, inside the 'Gallery of Pirates' open-book border): Henry Morgan with long wavy hair and a mustache lounging on wooden barrels holding a tankard, surrounded by his armed buccaneer crew (one holding an axe, one with an eyepatch, one sleeping on a bench) inside a stone room.",
+      "pdf_page": 43,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p042.png"
+    },
+    {
+      "book_page": 43,
+      "printed_folio": "43",
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "Spanish. He was known for his bravery—and for his cruelty and wild ways. He attacked Spanish towns even after England and Spain had stopped fighting.",
+        "To keep peace with Spain, the king of England had Morgan arrested. But Morgan was such a hero in England that he was never put on trial. He was later knighted and named deputy governor of Jamaica!"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Continuation of top illustration from page 42 (inside the 'Gallery of Pirates' open-book border): buccaneers armed with a musket, sword, and pistols standing over a kneeling prisoner with tied hands next to a treasure chest.",
+      "pdf_page": 42,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p043.png"
+    },
+    {
+      "book_page": 44,
+      "printed_folio": null,
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [
+        "Captain Kidd"
+      ],
+      "body_paragraphs": [
+        "William Kidd was a New York sea captain. In 1695, the king of England hired Captain Kidd to hunt down pirates who were attacking trading ships. Instead, Captain Kidd and his crew *became* pirates—and began attacking trading ships themselves!",
+        "When he returned from his voyage,"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Bottom half illustration (spread continues onto page 45, inside the 'Gallery of Pirates' open-book border): a British courtroom scene with a judge in wig and hat seated on the left, powdered-wig lawyers/clerks at a long table with books and papers (one standing and pointing toward Captain Kidd on page 45), and a gallery of spectators in tricorn hats behind a wooden rail.",
+      "pdf_page": 44,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p044.png"
+    },
+    {
+      "book_page": 45,
+      "printed_folio": null,
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "Captain Kidd was put on trial. He claimed his crew had forced him to become a pirate. But Kidd was found guilty and hanged in 1701.",
+        "Captain Kidd buried some of his treasure before he was caught. Later, many legends grew up about the hidden treasure of Captain Kidd."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Continuation of courtroom trial spread from page 44 (inside the 'Gallery of Pirates' open-book border): Captain Kidd standing inside a wooden prisoner's dock wearing a long coat and cravat, flanked by a wigged bailiff/guard and a crowd of spectators in tricorn hats.",
+      "pdf_page": 45,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p045.png"
+    },
+    {
+      "book_page": 46,
+      "printed_folio": null,
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page illustration (spread continues onto bottom of page 47, inside the 'Gallery of Pirates' open-book border): Henry 'Long Ben' Avery standing proudly on a ship's deck in a tricorn hat, long coat, and wide belt with pistols, hands on hips, watching his crew haul treasure chests and sacks aboard the ship.",
+      "pdf_page": 47,
+      "swapped": true,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p046.png"
+    },
+    {
+      "book_page": 47,
+      "printed_folio": "47",
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [
+        "Long Ben (Henry Avery)"
+      ],
+      "body_paragraphs": [
+        "Henry \"Long Ben\" Avery started out as a sailor in the British navy. In 1694, he was hired as a privateer. When the crew of his privateer ship didn't receive any pay, they decided to become pirates. They elected Long Ben as their captain.",
+        "Long Ben and his crew captured a sailing ship from India. The ship was loaded with diamonds and other treasure. The treasure was worth over $400 million in today's money!",
+        "Long Ben retired with his great riches. But legend says he was later cheated out of all his money and died in poverty."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Bottom illustration continuing the deck scene from page 46 (inside the 'Gallery of Pirates' open-book border): a bearded pirate in a headscarf and earring carrying a heavy sack of loot by the ship's wooden rail.",
+      "pdf_page": 46,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p047.png"
+    },
+    {
+      "book_page": 48,
+      "printed_folio": null,
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [
+        "Black Bart (Bartholomew Roberts)"
+      ],
+      "body_paragraphs": [
+        "Bartholomew Roberts was the most successful pirate of the Golden Age. He began his pirate career as a regular sailor.",
+        "In 1719, a ship he was sailing on was at-"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Bottom illustration (spread continues onto page 49, inside the 'Gallery of Pirates' open-book border): Black Bart (Bartholomew Roberts) leaning against a ship's wooden railing in a tricorn hat, ornate long coat, and pistols tucked in his sash, holding out a spyglass toward the right; a young crewman in a bandana stands behind him.",
+      "pdf_page": 49,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p048.png"
+    },
+    {
+      "book_page": 49,
+      "printed_folio": "49",
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "tacked by pirates. Roberts joined them and became a pirate himself. The pirates later made him captain of the ship. Roberts then became known as Black Bart.",
+        "In less than four years, Black Bart captured 400 ships! He was finally killed in a sea battle with the British Royal Navy."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Continuation of spread from page 48 (inside the 'Gallery of Pirates' open-book border): the end of Black Bart's spyglass entering from the left, looking across open wavy seas toward a distant multi-masted sailing ship under clouds, with the ship's wooden rail in the foreground.",
+      "pdf_page": 48,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p049.png"
+    },
+    {
+      "book_page": 50,
+      "printed_folio": null,
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [
+        "Calico Jack (John Rackham), Anne Bonny, and Mary Read"
+      ],
+      "body_paragraphs": [
+        "John Rackham was captain of a pirate ship"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Large illustration inside the 'Gallery of Pirates' open-book border showing Calico Jack (John Rackham) in the center wearing a tricorn hat, dark coat, and crossed pistol belts, with his arms around Anne Bonny and Mary Read on either side—both dressed as male pirates carrying cutlasses and pistols—standing on a sandy beach with a pirate ship anchored in the background sea.",
+      "pdf_page": 50,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p050.png"
+    },
+    {
+      "book_page": 51,
+      "printed_folio": "51",
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "text_only",
+      "headings": [],
+      "body_paragraphs": [
+        "in the Caribbean in the early 1700s. He was called Calico Jack because he liked to wear colorful clothes made from a kind of cloth called *calico*.",
+        "Anne Bonny met Calico Jack while he was ashore on the island where she lived. They fell in love. Anne dressed as a man and joined Calico Jack's pirate crew.",
+        "On one of his pirate attacks, Calico Jack captured a young sailor. The sailor wanted to join the pirate crew. The sailor turned out to be another woman dressed as a man! The woman's name was Mary Read.",
+        "Anne Bonny and Mary Read sailed with Calico Jack until his ship was captured in 1720. Reports say only Anne and Mary fought to defend their pirate ship! All the men hid below deck. Calico Jack was hanged for his crimes. Anne Bonny and Mary Read were sent to prison."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Framed within the 'Gallery of Pirates' open-book page border.",
+      "pdf_page": 51,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p051.png"
+    },
+    {
+      "book_page": 52,
+      "printed_folio": "52",
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page illustration (spread continues onto page 53, inside the 'Gallery of Pirates' open-book border) of Blackbeard (Edward Teach) vaulting over a ship's wooden railing with wild eyes, his long braided black beard and hair lit with smoking pieces of rope, brandishing a raised cutlass in his right hand and a pistol in his left, with additional pistols strapped across his chest.",
+      "pdf_page": 52,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p052.png"
+    },
+    {
+      "book_page": 53,
+      "printed_folio": "53",
+      "chapter": "3. The Golden Age of Pirates",
+      "page_type": "text_with_illustration",
+      "headings": [
+        "Blackbeard (Edward Teach)"
+      ],
+      "body_paragraphs": [
+        "Blackbeard was the most famous pirate of all time. But Blackbeard was a pirate for only two years, from 1716 to 1718!",
+        "Blackbeard got his nickname from his long, bushy black beard. When he went into battle, he would braid pieces of rope into his beard and long hair. Then he would set them on fire!",
+        "People were so afraid of Blackbeard that they almost always gave up without a fight. Finally, the governor of Virginia sent the navy to hunt Blackbeard down. The pirate fought like a wild man. He was finally killed by the crew of a navy ship."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Continuation of the ship's wooden railing, clouds, and wisp of smoke from page 52 at top left and bottom (inside the 'Gallery of Pirates' open-book border).",
+      "pdf_page": 53,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p053.png"
+    },
+    {
+      "book_page": 54,
+      "printed_folio": null,
+      "chapter": "4. Pirate Ships",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [
+        "Greek galley"
+      ],
+      "illustration_notes": "Full-page illustration of an ancient Greek galley with a striped square sail, row of oars, painted eye on the bow, ramming prow, and curved stern sailing across wavy seas under billowing clouds and seabirds.",
+      "pdf_page": 54,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p054.png"
+    },
+    {
+      "book_page": 55,
+      "printed_folio": 55,
+      "chapter": "4. Pirate Ships",
+      "page_type": "chapter_opener",
+      "headings": [
+        "4",
+        "Pirate Ships"
+      ],
+      "body_paragraphs": [
+        "Over the centuries, pirates have roamed the seas in many different kinds of ships.",
+        "Most early pirate ships were galleys. A galley is a big rowboat with sails. When there was a good wind, a galley's sails were used for extra speed.",
+        "The Barbary corsairs had huge galleys. It took nearly a hundred men to row them. They also carried troops of soldiers. These ships almost never went on long ocean"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Crossed cutlasses icon beneath the chapter number 4; clouds at the top edge and ocean waves along the bottom edge continuing from page 54.",
+      "pdf_page": 55,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p055.png"
+    },
+    {
+      "book_page": 56,
+      "printed_folio": 56,
+      "chapter": "4. Pirate Ships",
+      "page_type": "text_and_illustration",
+      "headings": [
+        "Sailing Ships"
+      ],
+      "body_paragraphs": [
+        "voyages. There were so many men, there was hardly any room for supplies!",
+        "During the Golden Age of Pirates, most pirate ships were sailing ships. They used the wind to carry them on their long voyages in search of treasure."
+      ],
+      "sidebars": [],
+      "captions": [
+        "Barbary corsairs' galley"
+      ],
+      "illustration_notes": "Engraving-style illustration of a large Barbary corsairs' galley packed with rowers and soldiers, featuring long rows of oars, a tall mast with lateen sail and streamers, and a covered stern cabin on rough seas with another ship in the distance.",
+      "pdf_page": 57,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p056.png"
+    },
+    {
+      "book_page": 57,
+      "printed_folio": 57,
+      "chapter": "4. Pirate Ships",
+      "page_type": "text_and_sidebar",
+      "headings": [],
+      "body_paragraphs": [
+        "These sailing ships were alike in many ways. They were all made of wood. They all had large sails made of heavy cloth. The sails hung from beams called *yardarms*. The yardarms were attached to tall poles called *masts*.",
+        "Pirate sailing ships all had space for storing supplies and treasure. Most carried several cannons and smaller guns for attacking other ships at sea."
+      ],
+      "sidebars": [
+        "Jack: A cannon is a large gun, usually mounted on wheels.",
+        "Pirate Ships\nMade of wood\nLarge sails\nYardarms\nMasts\nStorage space\nGuns"
+      ],
+      "captions": [],
+      "illustration_notes": "Portrait of Jack in the right margin above his note defining a cannon; handwritten notebook list titled 'Pirate Ships' at the lower left.",
+      "pdf_page": 56,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p057.png"
+    },
+    {
+      "book_page": 58,
+      "printed_folio": 58,
+      "chapter": "4. Pirate Ships",
+      "page_type": "text_and_illustration",
+      "headings": [
+        "Kinds of Sailing Ships"
+      ],
+      "body_paragraphs": [
+        "There are many different kinds of sailing ships.",
+        "*Sloops* were a favorite kind of ship for pirates. They are small ships with only one mast. Pirate sloops couldn't hold as many guns or men as larger ships. But in battle, they could move around more easily. Best of all, sloops were very fast."
+      ],
+      "sidebars": [],
+      "captions": [
+        "Sloop"
+      ],
+      "illustration_notes": "Line drawing of a single-masted sailing sloop with sails and rigging, labeled 'Sloop' with an arrow.",
+      "pdf_page": 59,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p058.png"
+    },
+    {
+      "book_page": 59,
+      "printed_folio": 59,
+      "chapter": "4. Pirate Ships",
+      "page_type": "text_and_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "Speed was important to pirates. Their ships had to be fast to catch ships they wanted to attack. They also had to be fast to escape from ships attacking *them*!",
+        "*Schooners* (SKOO-nurz) and *brigantines* (BRIG-un-teenz) have two masts. They are also very fast. Schooners were popular with American privateers in the late 1700s and early 1800s."
+      ],
+      "sidebars": [],
+      "captions": [
+        "Schooner"
+      ],
+      "illustration_notes": "Line drawing of a two-masted topsail schooner with sails and rigging, labeled 'Schooner' with an arrow.",
+      "pdf_page": 58,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p059.png"
+    },
+    {
+      "book_page": 60,
+      "printed_folio": 60,
+      "chapter": "4. Pirate Ships",
+      "page_type": "text_and_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "*Barques* (BARKS) have three or more masts. They are slower than smaller sailing ships. Some pirates liked barques because they could carry more guns—and more *treasure*!"
+      ],
+      "sidebars": [],
+      "captions": [
+        "Barque"
+      ],
+      "illustration_notes": "Line drawing of a three-masted barque with full sails and rigging, labeled 'Barque' with an arrow.",
+      "pdf_page": 60,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p060.png"
+    },
+    {
+      "book_page": 61,
+      "printed_folio": null,
+      "chapter": "4. Pirate Ships",
+      "page_type": "sidebar_and_illustration",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [
+        "Kinds of Sailing Ships\nSloops—one mast\nSchooners—two masts\nBrigantines—two masts\nBarques—three or more masts",
+        "Turn the page to see the parts of a pirate ship."
+      ],
+      "captions": [
+        "This way"
+      ],
+      "illustration_notes": "Handwritten notebook summary of sailing ship types at top; below, Jack and Annie dressed as pirates carry a large anchor pointing right, with 'This way' written on the anchor.",
+      "pdf_page": 61,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p061.png"
+    },
+    {
+      "book_page": 62,
+      "printed_folio": null,
+      "chapter": "4. Pirate Ships",
+      "page_type": "diagram_spread_left",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [
+        "Mast",
+        "Yardarm",
+        "Rudder"
+      ],
+      "illustration_notes": "Left half of a two-page labeled diagram of a pirate sailing ship framed by a knotted nautical rope border, showing the stern, masts, yardarms, rigging, and rudder.",
+      "pdf_page": 62,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p062.png"
+    },
+    {
+      "book_page": 63,
+      "printed_folio": null,
+      "chapter": "4. Pirate Ships",
+      "page_type": "diagram_spread_right",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [
+        "Sails",
+        "Crow's nest",
+        "Bowsprit",
+        "Rigging",
+        "Upper deck",
+        "Hull",
+        "Cannon"
+      ],
+      "illustration_notes": "Right half of a two-page labeled diagram of a pirate sailing ship framed by a knotted nautical rope border, showing the sails, crow's nest, rigging, upper deck, bowsprit, hull, and cannons.",
+      "pdf_page": 63,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p063.png"
+    },
+    {
+      "book_page": 64,
+      "printed_folio": null,
+      "chapter": "5. A Pirate's Life",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page illustration on a pirate ship deck: a bearded pirate captain in a tricorn hat sits on a wooden barrel holding up a sheet of paper (the Articles) and gesturing with one finger while crew members listen around him and from the upper deck railing.",
+      "pdf_page": 64,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p064.png"
+    },
+    {
+      "book_page": 65,
+      "printed_folio": 65,
+      "chapter": "5. A Pirate's Life",
+      "page_type": "chapter_opener",
+      "headings": [
+        "5",
+        "A Pirate's Life"
+      ],
+      "body_paragraphs": [
+        "Pirates were thieves, murderers, and kidnappers. They didn't obey the laws of any land. They did, however, obey rules on board their ships.",
+        "Pirates called their rules *the Articles*. The Articles told the men how to behave on board. They listed punishments for breaking the rules. They explained how stolen treasure would be shared by the crew and captain."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Crossed cutlasses icon beneath the chapter number 5; clouds and ship rigging at upper left, and a wooden ship deck plank with a rat along the bottom edge.",
+      "pdf_page": 65,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p065.png"
+    },
+    {
+      "book_page": 66,
+      "printed_folio": null,
+      "chapter": "5. A Pirate's Life",
+      "page_type": "text_and_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "Every pirate ship had its own set of Articles. Here are some common rules:"
+      ],
+      "sidebars": [
+        "Pirate Rules\n1. Every man in the crew shall get an equal share of what is stolen.\n2. No fighting.\n3. No gambling.\n4. No women allowed on board ship.\n5. Weapons must be kept clean and ready.\n6. Punishment for stealing, running away from a fight, or keeping secrets is DEATH!"
+      ],
+      "captions": [],
+      "illustration_notes": "A parchment titled 'Pirate Rules' nailed to a wooden ship mast; Annie (left), Jack (bottom foreground), and a scowling pirate in a headscarf (right) look at the posted rules.",
+      "pdf_page": 66,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p066.png"
+    },
+    {
+      "book_page": 67,
+      "printed_folio": 67,
+      "chapter": "5. A Pirate's Life",
+      "page_type": "text_only",
+      "headings": [
+        "Pirate Captains"
+      ],
+      "body_paragraphs": [
+        "There were many jobs on a pirate ship. The most important job was that of the captain.",
+        "The captain led the crew in battle. He also *navigated* the ship. This means he was in charge of getting the ship where it was supposed to go.",
+        "A pirate captain had to follow the Articles, too. If he didn't do a good job, the crew might throw him overboard and elect a new captain!",
+        "Even if the captain did a good job, the crew still had lots of power. They voted to decide where the ship would travel. They voted on where and when to go ashore. They voted on whether or not to attack a ship they met at sea."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small cloud wisps along the very top left edge.",
+      "pdf_page": 67,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p067.png"
+    },
+    {
+      "book_page": 68,
+      "printed_folio": null,
+      "chapter": "5. A Pirate's Life",
+      "page_type": "text_and_illustration",
+      "headings": [
+        "The Quartermaster"
+      ],
+      "body_paragraphs": [
+        "The ship's *quartermaster* also had an important job.",
+        "The quartermaster decided what to steal from a captured ship. He divided up what the pirates stole. He handed out the food. And he told each man what work to do on board the ship."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Left half of a two-page illustration across pages 68-69 showing a pirate ship deck at sea: crew members by the wooden railing and cannon, ropes, barrels, and a rat sitting on a barrel in the lower left.",
+      "pdf_page": 68,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p068.png"
+    },
+    {
+      "book_page": 69,
+      "printed_folio": null,
+      "chapter": "5. A Pirate's Life",
+      "page_type": "text_and_illustration",
+      "headings": [
+        "Life at Sea"
+      ],
+      "body_paragraphs": [
+        "Pirate crews had to work hard to keep their ships in good shape. Sails and ropes had to be mended. Cannons had to be cleaned. Decks had to be washed."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Right half of a two-page illustration across pages 68-69 showing the busy deck of a pirate ship: crew members scrubbing the deck, carrying a bucket, mending sails, pulling ropes, and coiling rigging around a stowed ship's boat while the pirate captain watches from the upper deck railing.",
+      "pdf_page": 69,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p069.png"
+    },
+    {
+      "book_page": 70,
+      "printed_folio": 70,
+      "chapter": "5. A Pirate's Life",
+      "page_type": "text_and_sidebar",
+      "headings": [],
+      "body_paragraphs": [
+        "Food was hard to find on long sea voyages. Sometimes pirates took a few chickens on board for eggs. They also took dried meat and stale biscuits. The biscuits were called *hardtack*. Stories say pirates ate them in the dark so they wouldn't see the bugs inside!",
+        "Pirates who were at sea for a long time sometimes got a disease called *scurvy* (SKUR-vee). For many years, no one knew what caused scurvy. Doctors finally learned that it was caused by a lack of vitamin C.",
+        "Fresh drinking water was hard to come by on long voyages. Pirates could"
+      ],
+      "sidebars": [
+        "Jack: British sailors were nicknamed limeys because they ate limes to prevent scurvy!"
+      ],
+      "captions": [
+        "Hardtack"
+      ],
+      "illustration_notes": "Photograph of a round piece of hardtack biscuit at top left labeled 'Hardtack' with an arrow; portrait of Jack in the lower left margin above his note about British sailors ('limeys').",
+      "pdf_page": 70,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p070.png"
+    },
+    {
+      "book_page": 71,
+      "printed_folio": 71,
+      "chapter": "5. A Pirate's Life",
+      "page_type": "text_and_sidebar",
+      "headings": [
+        "Pirate Punishments"
+      ],
+      "body_paragraphs": [
+        "not drink water from the salty sea. So their ships carried barrels of beer and bottles of wine and rum.",
+        "Long voyages often meant many days with little to do. Life on board ship could get boring. To pass the time, pirates gambled with dice. They sometimes fought with one another.",
+        "The Articles often had rules against gambling and fighting. It was the quartermaster's job to hand out punishments to anyone who broke the rules.",
+        "In some stories about pirates, a person who broke the rules was made to *walk the plank*. The person was blindfolded. His hands were tied. A wide plank was put over the ship's side. The person"
+      ],
+      "sidebars": [
+        "Annie: Yikes! There were lots of rats on pirate ships. They ate everything—even the wood of the ship!"
+      ],
+      "captions": [],
+      "illustration_notes": "Portrait of Annie in the upper right margin above her note about rats on pirate ships.",
+      "pdf_page": 71,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p071.png"
+    },
+    {
+      "book_page": 72,
+      "printed_folio": 72,
+      "chapter": "5. A Pirate's Life",
+      "page_type": "text_and_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "walked to the end of the plank. Then he fell into the sea.",
+        "There is not much proof though, that walking the plank actually happened in real life. Pirates who broke the rules were much more likely to be whipped or shot."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Classic illustration of a blindfolded, bound prisoner walking a wooden plank over the side of a ship while pirates watch from the deck; shoreline and ocean waves along the bottom continuing onto page 73.",
+      "pdf_page": 72,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p072.png"
+    },
+    {
+      "book_page": 73,
+      "printed_folio": null,
+      "chapter": "5. A Pirate's Life",
+      "page_type": "text_and_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "Another terrible punishment was called *marooning* (muh-ROON-ing). People who were marooned were taken to a deserted island. They were put off the ship. The ship then sailed away, leaving the person alone.",
+        "The deserted island was usually tiny. The marooned person would starve to death, drown, or die of thirst. He was often left with a gun so he could take his own life."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Illustration of a barefoot, ragged marooned pirate standing alone on the rocky shore of a tiny deserted island, watching a sailing ship sail away on the horizon under low clouds.",
+      "pdf_page": 73,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p073.png"
+    },
+    {
+      "book_page": 74,
+      "printed_folio": 74,
+      "chapter": "5. A Pirate's Life",
+      "page_type": "feature_spread_left",
+      "headings": [
+        "Jack and Annie Present: Talk Like a Pirate"
+      ],
+      "body_paragraphs": [
+        "Show a leg!—Get up!",
+        "Pirates slept in hammocks. When they started to get out of a hammock, they would *show a leg* over the side."
+      ],
+      "sidebars": [],
+      "captions": [
+        "Annie: Show a leg, lubber! Or I'll send you to Davy Jones's locker!",
+        "Jack: Shiver me timbers, matey!"
+      ],
+      "illustration_notes": "Left half of a knotted-rope-bordered two-page feature ('Jack and Annie Present: Talk Like a Pirate') with a ribbon banner at top. Below deck on a pirate ship, Annie dressed as a pirate points at Jack lounging in a hammock, with speech bubbles.",
+      "pdf_page": 74,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p074.png"
+    },
+    {
+      "book_page": 75,
+      "printed_folio": 75,
+      "chapter": "5. A Pirate's Life",
+      "page_type": "feature_spread_right",
+      "headings": [],
+      "body_paragraphs": [
+        "Lubber—clumsy sailor",
+        "*Lubber* is short for *landlubber*—a person who is happier on land than at sea.",
+        "Davy Jones's locker—the bottom of the ocean",
+        "In the 1630s, a pirate named David Jones decided to sink a ship that he and his crew had attacked. After that, pirates said that anything sunk or thrown overboard (including people!) was *sent to Davy Jones's locker*.",
+        "Shiver me timbers!—Oh, wow!",
+        "Pirates called a ship's masts *timbers*. The timbers would *shiver*, or shake, in a storm.",
+        "Matey—friend",
+        "Sailors from the same ship are called shipmates. *Matey* is short for *shipmate*."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Right half of the knotted-rope-bordered two-page feature 'Jack and Annie Present: Talk Like a Pirate'.",
+      "pdf_page": 75,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p075.png"
+    },
+    {
+      "book_page": 76,
+      "printed_folio": null,
+      "chapter": "6. Pirate Treasure",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page black-and-white illustration of five pirates gathered around an open treasure chest overflowing with coins, goblets, and jewelry. A captain wearing an eyepatch, mustache, and tricorn hat holds up a sack of loot; a bald pirate with a mustache and earring holds up beaded necklaces; another pirate holds up a goblet; two pirates kneel reaching into the chest. Clouds rise at the top.",
+      "pdf_page": 76,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p076.png"
+    },
+    {
+      "book_page": 77,
+      "printed_folio": 77,
+      "chapter": "6. Pirate Treasure",
+      "page_type": "chapter_opener",
+      "headings": [
+        "6",
+        "Pirate Treasure"
+      ],
+      "body_paragraphs": [
+        "Why were pirates willing to put up with terrible living conditions at sea? Why were they willing to be so mean and cruel? Why were they willing to risk dying for their crimes?",
+        "For most pirates, the answer was simple: *money*.",
+        "One successful raid on a treasure ship could make all the members of a pirate crew rich for the rest of their lives."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Cloud outlines continuing from page 76 at top left; crossed cutlasses emblem beneath chapter number 6.",
+      "pdf_page": 77,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p077.png"
+    },
+    {
+      "book_page": 78,
+      "printed_folio": 78,
+      "chapter": "6. Pirate Treasure",
+      "page_type": "text_with_photo_and_sidebars",
+      "headings": [
+        "Booty"
+      ],
+      "body_paragraphs": [
+        "Pirates called their stolen treasure *booty*. For pirates, the best booty was gold.",
+        "Gold was prized all over the world. Pirates dreamed of capturing ships full of gold coins, gold bars, or gold jewelry."
+      ],
+      "sidebars": [
+        "Jack: Booty is anything of value taken by force from an enemy.",
+        "Annie: Spanish gold coins were called doubloons (duh-BLOONZ). Eight doubloons were worth a whole year's pay for a regular sailor!"
+      ],
+      "captions": [],
+      "illustration_notes": "Jack's portrait icon at top left next to the Booty definition sidebar; black-and-white photograph of six Spanish gold doubloons resting on an open hand; Annie's portrait icon at bottom left next to the handwritten-style doubloons note.",
+      "pdf_page": 78,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p078.png"
+    },
+    {
+      "book_page": 79,
+      "printed_folio": 79,
+      "chapter": "6. Pirate Treasure",
+      "page_type": "text_with_photo",
+      "headings": [],
+      "body_paragraphs": [
+        "Silver was also very valuable booty. Silver coins were called *pieces of eight*. That's because each coin was worth eight Spanish *reales* (ray-AH-layz)—about twenty-three dollars today.",
+        "Unfortunately for pirates, very few trading ships carried treasure chests filled with gold and silver. So the pirates usually had to settle for other booty.",
+        "When pirates captured a ship, they took almost anything of value. They stole tobacco, spices, and sugar to sell when they reached land. They stole jewelry from the passengers. They stole guns, swords, and daggers from the crew.",
+        "Pirates also stole sails and ropes to use on their own ship. They stole food, water,"
+      ],
+      "sidebars": [],
+      "captions": [
+        "Pieces of eight"
+      ],
+      "illustration_notes": "Black-and-white photograph of two overlapping silver pieces of eight coins on the right, with a handwritten arrow and caption 'Pieces of eight'.",
+      "pdf_page": 79,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p079.png"
+    },
+    {
+      "book_page": 80,
+      "printed_folio": 80,
+      "chapter": "6. Pirate Treasure",
+      "page_type": "text_with_photo_and_sidebars",
+      "headings": [],
+      "body_paragraphs": [
+        "beer, and wine to share among themselves. They stole any medicine they could find, too. Medicine was thought to be great booty because pirates suffered so much disease.",
+        "Sometimes pirates even stole the whole ship! They turned it into a pirate ship and forced the crew to join them. The choice they gave the crew was simple: *Join us or die!*"
+      ],
+      "sidebars": [
+        "Annie: Blackbeard's famous pirate ship, the Queen Anne's Revenge, was once a French trading ship."
+      ],
+      "captions": [
+        "Jack: A ship doctor's medicine chest"
+      ],
+      "illustration_notes": "Jack's portrait icon on the left with a handwritten arrow pointing to a black-and-white photograph of an open wooden ship doctor's medicine chest filled with bottles and instruments; Annie's portrait icon at bottom left next to the Queen Anne's Revenge sidebar.",
+      "pdf_page": 80,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p080.png"
+    },
+    {
+      "book_page": 81,
+      "printed_folio": 81,
+      "chapter": "6. Pirate Treasure",
+      "page_type": "text_with_list",
+      "headings": [
+        "Pirate Booty",
+        "Sharing the Booty"
+      ],
+      "body_paragraphs": [
+        "The Articles for a ship had strict rules about how booty was to be shared. Most members of the crew got an equal part of everything that was stolen. The captain, quartermaster, and ship's doctor usually got a little more than everyone else."
+      ],
+      "sidebars": [
+        "Pirate Booty\nGold doubloons\nSilver pieces of eight\nTobacco, spices, and sugar\nJewelry\nGuns, swords, and daggers\nSails and ropes\nFood and water\nBeer and wine\nMedicine\nWhole ship"
+      ],
+      "captions": [],
+      "illustration_notes": "Handwritten-style notebook list titled 'Pirate Booty' occupying the top half of the page.",
+      "pdf_page": 81,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p081.png"
+    },
+    {
+      "book_page": 82,
+      "printed_folio": null,
+      "chapter": "6. Pirate Treasure",
+      "page_type": "text_with_illustration",
+      "headings": [
+        "Buried Treasure"
+      ],
+      "body_paragraphs": [
+        "The punishment for anyone who tried to keep more than his share of the booty was death or marooning.",
+        "There are many stories about pirates burying chests full of booty on secret islands. The pirates in the stories often make maps showing where the treasure is buried."
+      ],
+      "sidebars": [],
+      "captions": [
+        "Captain Kidd burying treasure"
+      ],
+      "illustration_notes": "Historical illustration of Captain Kidd standing with arms crossed on a sandy island shore while crewmen bury treasure chests and sacks, with a sailing ship anchored offshore; arrow pointing to Captain Kidd with handwritten caption 'Captain Kidd burying treasure'.",
+      "pdf_page": 82,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p082.png"
+    },
+    {
+      "book_page": 83,
+      "printed_folio": 83,
+      "chapter": "6. Pirate Treasure",
+      "page_type": "text_only",
+      "headings": [
+        "Sunken Treasure"
+      ],
+      "body_paragraphs": [
+        "The truth is that pirates hardly ever buried their treasure. In real life, they usually divided the booty soon after it was stolen. Then each man spent most of his share as soon as he was on land again.",
+        "There may not be any pirate treasure still buried on secret islands. But there is definitely pirate treasure at the bottom of the ocean.",
+        "Over the years, many pirate ships sank in storms. Others went down in battle. When a pirate ship sank, its treasure sank with it!",
+        "For centuries, people have searched for sunken pirate ships. None were ever found—until undersea divers recently made two amazing discoveries."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 83,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p083.png"
+    },
+    {
+      "book_page": 84,
+      "printed_folio": null,
+      "chapter": "6. Pirate Treasure",
+      "page_type": "text_with_photo_and_illustration",
+      "headings": [
+        "Sunken Pirate Ships",
+        "The *Whydah*"
+      ],
+      "body_paragraphs": [
+        "In 1984, a sea explorer named Barry Clifford found items from the wreck of the pirate ship *Whydah* (WID-uh). The *Whydah* was sunk off the coast of Massachusetts in 1717. It had belonged to a pirate called Black Sam Bellamy. The *Whydah* was filled with gold and silver coins."
+      ],
+      "sidebars": [],
+      "captions": [
+        "These coins are from the wreck of the Whydah."
+      ],
+      "illustration_notes": "Decorative scroll banner at top reading 'Sunken Pirate Ships'; black-and-white photograph of recovered coins from the Whydah with handwritten arrow caption; underwater line-art scene along the bottom and right showing a sunken ship hull, rigging, a cannon on the sandy seabed, and swimming fish.",
+      "pdf_page": 84,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p084.png"
+    },
+    {
+      "book_page": 85,
+      "printed_folio": null,
+      "chapter": "6. Pirate Treasure",
+      "page_type": "text_with_photo_and_illustration",
+      "headings": [
+        "The *Queen Anne's Revenge*"
+      ],
+      "body_paragraphs": [
+        "In 1996, a research team discovered another sunken ship. This one was off the coast of North Carolina. The research team is now almost sure it is Blackbeard's ship, the *Queen Anne's Revenge*!"
+      ],
+      "sidebars": [],
+      "captions": [
+        "This bronze bell is thought to be from the Queen Anne's Revenge."
+      ],
+      "illustration_notes": "Underwater illustration continuing from page 84 showing two scuba divers (resembling Jack in glasses and Annie holding a net) swimming down with bubbles toward a sunken treasure chest, ship rigging, and a cannon on the ocean floor, surrounded by fish; inset black-and-white photograph of a bronze ship's bell at bottom right with arrow caption.",
+      "pdf_page": 85,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p085.png"
+    },
+    {
+      "book_page": 86,
+      "printed_folio": null,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-page black-and-white illustration of a chaotic sea battle on ship decks: pirates armed with cutlasses and pistols boarding another vessel across the rails amid gunsmoke, masts, rigging, barrels, and a ship's boat.",
+      "pdf_page": 86,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p086.png"
+    },
+    {
+      "book_page": 87,
+      "printed_folio": 87,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "chapter_opener",
+      "headings": [
+        "7",
+        "Pirate Attack!"
+      ],
+      "body_paragraphs": [
+        "Pirates used many weapons when they attacked another ship. Their best weapon was often not a gun, a knife, or a sword. It was surprise!",
+        "Sometimes pirates tried to fool the crew of the ship they wanted to attack. They pretended their pirate ship was an ordinary trading ship. They hid their weapons. They flew the flag of the other ship's country."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Corner of a sail and rigging continuing from page 86 at top left; crossed cutlasses emblem under chapter number 7; small corner of illustration at bottom left.",
+      "pdf_page": 87,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p087.png"
+    },
+    {
+      "book_page": 88,
+      "printed_folio": 88,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "text_with_illustration_and_sidebar",
+      "headings": [],
+      "body_paragraphs": [
+        "When their ship was next to the other ship, the pirates fired their cannons and raised their pirate flag. They threw *grappling irons* into the rigging of the other ship. They pulled on the ropes attached to the grappling irons and drew the ships together."
+      ],
+      "sidebars": [
+        "Jack: Some pirates even wore dresses and bonnets to fool the other ship's crew!"
+      ],
+      "captions": [],
+      "illustration_notes": "Historical painting reproduction showing pirates crouching in ambush on the deck of a ship while one stands on a barrel and others wave hats near the rail; Jack's portrait icon below on the left next to his handwritten note.",
+      "pdf_page": 88,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p088.png"
+    },
+    {
+      "book_page": 89,
+      "printed_folio": 89,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "text_with_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "The pirates jumped onto the deck of the other ship. They screamed and yelled. They fired pistols. They waved swords and daggers."
+      ],
+      "sidebars": [],
+      "captions": [
+        "Grappling irons"
+      ],
+      "illustration_notes": "Line-art illustration of two sailing ships side by side on choppy waves, firing cannons with puffs of smoke while pirates on the right ship throw grappling irons attached to ropes into the rigging of the left ship; two arrows labeled 'Grappling irons' point to a hooked iron and one in mid-air.",
+      "pdf_page": 89,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p089.png"
+    },
+    {
+      "book_page": 90,
+      "printed_folio": 90,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "text_with_photo_and_sidebar",
+      "headings": [
+        "Pirate Weapons"
+      ],
+      "body_paragraphs": [
+        "Pirates tried to be as scary as possible in an attack. They wanted their victims to surrender without a fight. Usually, that's exactly what happened! Most sailors were paid very poorly. They were not willing to give their lives to defend their ship's treasure.",
+        "When they did fight, pirates used many different kinds of weapons.",
+        "The cutlass (KUT-lus) was the favorite weapon of pirates during the Golden Age. A cutlass was a short sword"
+      ],
+      "sidebars": [
+        "Annie: Oh, wow! The pirate Black Sam Bellamy captured fifty ships—and all but two surrendered without a fight!"
+      ],
+      "captions": [
+        "Cutlass"
+      ],
+      "illustration_notes": "Annie's portrait icon at top left next to the Black Sam Bellamy sidebar; black-and-white photograph of a curved cutlass with a hand guard and arrow caption 'Cutlass'.",
+      "pdf_page": 90,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p090.png"
+    },
+    {
+      "book_page": 91,
+      "printed_folio": 91,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "text_with_photo_and_sidebar",
+      "headings": [],
+      "body_paragraphs": [
+        "with a wide, sharp blade. It had a hand guard to protect the pirate's fingers.",
+        "A cutlass was better than a long sword for fighting in a ship's tight spaces. It was also less likely to get tangled in the ship's rigging.",
+        "Pirates often fought with small knives called *daggers* (DAG-gurz). Like cutlasses, daggers were good for fighting in tight spaces.",
+        "During the 1700s, many pirates carried pistols called *flintlocks* (FLINT-loks). Flintlock pistols could fire only one shot"
+      ],
+      "sidebars": [
+        "Jack: Pirates liked daggers because they were easy to hide!"
+      ],
+      "captions": [],
+      "illustration_notes": "Black-and-white photograph of a dagger with a curved crossguard; Jack's portrait icon at right with an arrow pointing to the dagger and his handwritten note.",
+      "pdf_page": 91,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p091.png"
+    },
+    {
+      "book_page": 92,
+      "printed_folio": 92,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "text_with_photos_and_sidebar",
+      "headings": [],
+      "body_paragraphs": [
+        "before reloading. So a pirate attacking a ship often carried a flintlock pistol in each hand.",
+        "Pirates also had long guns called *muskets*. A musket's aim was more accurate than a flintlock pistol's. With a musket, a pirate could hit a target from 300 feet away."
+      ],
+      "sidebars": [
+        "Annie: Yikes!\nAfter he fired its one shot, a pirate often used his flintlock pistol's handle as a club."
+      ],
+      "captions": [
+        "Musket"
+      ],
+      "illustration_notes": "Black-and-white photograph of a flintlock pistol with Annie's portrait icon and an arrow pointing to the pistol's handle; black-and-white photograph of a long musket at the bottom with arrow caption 'Musket'.",
+      "pdf_page": 92,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p092.png"
+    },
+    {
+      "book_page": 93,
+      "printed_folio": 93,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "text_with_photo",
+      "headings": [],
+      "body_paragraphs": [
+        "Pirates sometimes began an attack by firing a musket at the other ship's *helmsman* (HELMZ-mun). The helmsman was the man steering the ship. If he was hit, the ship was much easier to capture.",
+        "Pirates used axes to cut through the rigging of the ship they were attacking.",
+        "Without rigging, the sails would fall down—and the ship would be \"dead in the water.\"",
+        "Pirates also used axes to smash down cabin doors and break open treasure chests.",
+        "Smoke bombs were sometimes used in"
+      ],
+      "sidebars": [],
+      "captions": [
+        "Ax"
+      ],
+      "illustration_notes": "Black-and-white photograph of a boarding ax with a pointed back spike, with arrow caption 'Ax'.",
+      "pdf_page": 93,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p093.png"
+    },
+    {
+      "book_page": 94,
+      "printed_folio": 94,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "text_with_list",
+      "headings": [
+        "Pirates' Weapons"
+      ],
+      "body_paragraphs": [
+        "pirate attacks. Pirates made smoke bombs by filling a pot or a bottle with tar and rags. They would set the smoke bombs on fire. Then they would throw them onto the ship they were attacking. The thick black smoke added to the confusion and fear.",
+        "Pirates might also fire cannons in an attack. Cannonballs were made of stone or iron. They could easily rip through sails or smash the wood of a ship."
+      ],
+      "sidebars": [
+        "Pirates' Weapons\nCutlasses\nDaggers\nFlintlock pistols\nMuskets\nAxes\nSmoke bombs\nCannons"
+      ],
+      "captions": [],
+      "illustration_notes": "Handwritten-style notebook list titled 'Pirates' Weapons' at the bottom half of the page.",
+      "pdf_page": 94,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p094.png"
+    },
+    {
+      "book_page": 95,
+      "printed_folio": 95,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "text_with_photo_and_sidebar",
+      "headings": [],
+      "body_paragraphs": [
+        "Cannons were also used by other ships *against* pirates. At the end of the Golden Age, the British navy attacked pirates with ships called *men-of-war*."
+      ],
+      "sidebars": [
+        "Jack: It took several men to load and fire a cannon like this one."
+      ],
+      "captions": [
+        "Cannon"
+      ],
+      "illustration_notes": "Black-and-white photograph of a ship's cannon mounted on a wheeled wooden carriage, with arrow caption 'Cannon'; Jack's portrait icon below on the right next to his handwritten note.",
+      "pdf_page": 95,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p095.png"
+    },
+    {
+      "book_page": 96,
+      "printed_folio": null,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "text_with_photo",
+      "headings": [],
+      "body_paragraphs": [
+        "Men-of-war were huge. They could carry many more cannons than a pirate ship could carry. They hunted down pirates in seas throughout the world."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Left half (verso) of a two-page black-and-white photograph of a British man-of-war ship model showing the stern, gunports, and aft masts and rigging. NOTE: In scans_fixed, book_p096.png and book_p097.png are swapped; this true page 96 is scanned in book_p097.png.",
+      "pdf_page": 97,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p096.png"
+    },
+    {
+      "book_page": 97,
+      "printed_folio": null,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "photo_with_sidebar",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [
+        "Annie: This is a model of the British man-of-war that attacked and defeated Black Bart."
+      ],
+      "captions": [],
+      "illustration_notes": "Right half (recto) of the two-page black-and-white photograph of the British man-of-war ship model showing the bow, bowsprit, foremast, and gunports; Annie's portrait icon at top right with an arrow pointing to the ship next to her handwritten note. NOTE: In scans_fixed, book_p096.png and book_p097.png are swapped; this true page 97 is scanned in book_p096.png.",
+      "pdf_page": 96,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p097.png"
+    },
+    {
+      "book_page": 98,
+      "printed_folio": 98,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "text_with_illustration",
+      "headings": [
+        "Pirate Flags",
+        "The Flag of Calico Jack"
+      ],
+      "body_paragraphs": [
+        "A pirate flag was called a *Jolly Roger*. The first pirate flags were bright red. The name *Jolly Roger* may have come from the French words *joli rouge* (zho-LEE ROOZH), which mean \"pretty red.\"",
+        "Here are some famous Jolly Rogers:",
+        "A skull, a skeleton, bones, or swords on a flag stood for violence and death."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Decorative nautical rope border framing the left half of the double-page spread and a scroll banner at top reading 'Pirate Flags'; illustration of Calico Jack's black pirate flag showing a white skull above two crossed cutlasses.",
+      "pdf_page": 98,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p098.png"
+    },
+    {
+      "book_page": 99,
+      "printed_folio": 99,
+      "chapter": "7. Pirate Attack!",
+      "page_type": "text_with_illustrations",
+      "headings": [
+        "The Flag of Blackbeard",
+        "The Flag of Black Bart",
+        "The Flag of Long Ben"
+      ],
+      "body_paragraphs": [
+        "The hourglass in the skeleton's hand meant time was running out for Blackbeard's victims!",
+        "On his flag, Black Bart dances with death!",
+        "The skull on Long Ben's flag wears a bandanna—like Long Ben might have worn himself."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Decorative nautical rope border framing the right half of the double-page spread; three black pirate flag illustrations: (1) Blackbeard's flag showing a horned skeleton holding an hourglass and a spear pointing at a bleeding heart; (2) Black Bart's flag showing a pirate holding an hourglass/cup together with a skeleton; (3) Long Ben's flag showing a skull in profile wearing a bandanna above crossed bones.",
+      "pdf_page": 99,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p099.png"
+    },
+    {
+      "book_page": 100,
+      "printed_folio": null,
+      "chapter": "8. Piracy After the Golden Age",
+      "page_type": "illustration_only",
+      "headings": [],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [
+        "British sailors battling [top edge cropped]"
+      ],
+      "illustration_notes": "Full-page historical black-and-white engraving showing British naval sailors in uniform with sabers and pistols battling Barbary corsairs/pirates on a ship's deck amid cannons and battle smoke. A handwritten-style caption box at the top left reads 'British sailors battling...' with the remainder of the line cropped off at the top edge of the scan.",
+      "pdf_page": 101,
+      "swapped": true,
+      "rotation_ccw": 90,
+      "scan_file": "scans_fixed/book_p100.png"
+    },
+    {
+      "book_page": 101,
+      "printed_folio": 101,
+      "chapter": "8. Piracy After the Golden Age",
+      "page_type": "chapter_start",
+      "headings": [
+        "8",
+        "Piracy After the Golden Age"
+      ],
+      "body_paragraphs": [
+        "The sea battles at the end of the Golden Age did not completely rid the world of pirates.",
+        "Barbary corsairs continued to attack ships near the Barbary Coast. Asian pirates still sailed the South China Sea. American privateers attacked British ships during the Revolutionary War.",
+        "In the 1800s, though, several events nearly wiped out piracy completely."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small black-and-white icon of two crossed cutlasses beneath the chapter number 8.",
+      "pdf_page": 100,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p101.png"
+    },
+    {
+      "book_page": 102,
+      "printed_folio": null,
+      "chapter": "8. Piracy After the Golden Age",
+      "page_type": "body_with_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "In 1816, the home port of the Barbary corsairs was destroyed. In 1849, the British navy destroyed a huge Asian pirate fleet. In 1856, many countries signed an agreement promising they would no longer hire privateers.",
+        "By then, the navies of many countries had begun to use steamships. Steamships didn't depend on the wind to move quickly across the sea. Pirates in their small sailing vessels were no match for the big, heavily armed steamships."
+      ],
+      "sidebars": [
+        "Jack: Steamships had engines that used steam power to turn big paddle wheels."
+      ],
+      "captions": [],
+      "illustration_notes": "Black-and-white historical illustration of a large 19th-century steamship with multiple masts and smokestacks moving through rough ocean waves. At bottom left, a small portrait of Jack (wearing glasses) appears beside his handwritten note.",
+      "pdf_page": 102,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p102.png"
+    },
+    {
+      "book_page": 103,
+      "printed_folio": 103,
+      "chapter": "8. Piracy After the Golden Age",
+      "page_type": "body_with_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "Pirates lived on, though, in adventure stories and legends.",
+        "*Treasure Island* is the most famous pirate adventure story of all time. It tells the tale of a boy who battles with pirates while searching for hidden treasure. *Treasure Island* was written in 1883 by Robert Louis Stevenson."
+      ],
+      "sidebars": [
+        "Annie: Long John Silver was a ship's cook who became a pirate captain in *Treasure Island*."
+      ],
+      "captions": [],
+      "illustration_notes": "Black-and-white illustration of Long John Silver standing on rocks, wearing a tricorn hat and long coat, leaning on a crutch with one leg, holding a pistol, and carrying a parrot on his shoulder. On the right, a small portrait of Annie appears above her handwritten note (with 'Treasure Island' underlined).",
+      "pdf_page": 103,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p103.png"
+    },
+    {
+      "book_page": 104,
+      "printed_folio": 104,
+      "chapter": "8. Piracy After the Golden Age",
+      "page_type": "body_with_illustration",
+      "headings": [],
+      "body_paragraphs": [
+        "*Peter Pan* was written in 1904 by J. M. Barrie as a play for children. Millions of people now know Peter Pan through books, plays, and movies.",
+        "Even today, there are new books and movies about pirates almost every year."
+      ],
+      "sidebars": [
+        "Jack: In *Peter Pan*, Peter battles the evil make-believe pirate Captain Hook."
+      ],
+      "captions": [],
+      "illustration_notes": "Black-and-white illustration of Captain Hook (in a pirate coat and feathered hat, swinging a sword) battling Peter Pan on a rocky shore by the sea. On the left, a small portrait of Jack appears above his handwritten note (with 'Peter Pan' underlined).",
+      "pdf_page": 104,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p104.png"
+    },
+    {
+      "book_page": 105,
+      "printed_folio": 105,
+      "chapter": "8. Piracy After the Golden Age",
+      "page_type": "body_text",
+      "headings": [],
+      "body_paragraphs": [
+        "Pirates no longer capture chests full of pieces of eight and gold doubloons. They capture our imaginations instead."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 105,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p105.png"
+    },
+    {
+      "book_page": 106,
+      "printed_folio": 106,
+      "chapter": "Doing More Research",
+      "page_type": "section_start",
+      "headings": [
+        "Doing More Research",
+        "Books"
+      ],
+      "body_paragraphs": [
+        "There's a lot more you can learn about pirates. The fun of research is seeing how many different sources you can explore.",
+        "Most libraries and bookstores have books about pirates.",
+        "Here are some things to remember when you're using books for research:",
+        "1. You don't have to read the whole book. Check the table of contents and the index to find the topics you're interested in."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small black-and-white illustration of an open book next to the handwritten-style subheading 'Books'.",
+      "pdf_page": 106,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p106.png"
+    },
+    {
+      "book_page": 107,
+      "printed_folio": 107,
+      "chapter": "Doing More Research",
+      "page_type": "body_text",
+      "headings": [],
+      "body_paragraphs": [
+        "2. Write down the name of the book. When you take notes, make sure you write down the name of the book in your notebook so you can find it again.",
+        "3. Never copy exactly from a book. When you learn something new from a book, put it in your own words.",
+        "4. Make sure the book is *nonfiction*. Some books tell make-believe stories about pirates. Make-believe stories are called *fiction*. They're fun to read, but not good for research.",
+        "Research books have facts and tell true stories. They are called *nonfiction*. A librarian or teacher can help you make sure the books you use for research are nonfiction."
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 107,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p107.png"
+    },
+    {
+      "book_page": 108,
+      "printed_folio": 108,
+      "chapter": "Doing More Research",
+      "page_type": "resource_list",
+      "headings": [
+        "Here are some good nonfiction books about pirates:"
+      ],
+      "body_paragraphs": [
+        "• *Best Book of Pirates* by Barnaby Harward",
+        "• *Caribbean Pirates: A Treasure Chest of Fact, Fiction, and Folklore* by George Beahm",
+        "• *Eyewitness: Pirate*, a DK Publishing book",
+        "• *The Great Pirate Activity Book* by Deri Robins",
+        "• *A Pirate's Life for Me!* by Julie Thompson and Brownie Macintosh"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 108,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p108.png"
+    },
+    {
+      "book_page": 109,
+      "printed_folio": 109,
+      "chapter": "Doing More Research",
+      "page_type": "body_with_illustration",
+      "headings": [
+        "Museums"
+      ],
+      "body_paragraphs": [
+        "Museums that specialize in ships and sea travel are called *maritime* museums. These museums usually have exhibits of model ships, plus many of the things used by sailors throughout the centuries, like compasses and telescopes.",
+        "When you go to a museum:",
+        "1. Be sure to take your notebook! Write down anything that catches your interest. Draw pictures, too!",
+        "2. Ask questions. There are almost always people at museums who can help you find what you're looking for.",
+        "3. Check the calendar. Many museums have special events and activities just for kids!"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small black-and-white illustration of a classical museum building with a banner reading 'MUSEUM' next to the handwritten-style subheading 'Museums'.",
+      "pdf_page": 109,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p109.png"
+    },
+    {
+      "book_page": 110,
+      "printed_folio": 110,
+      "chapter": "Doing More Research",
+      "page_type": "resource_list",
+      "headings": [
+        "Here are some maritime museums around the country:"
+      ],
+      "body_paragraphs": [
+        "• Flagship *Niagara*/Erie Maritime Museum (Erie, Pennsylvania)",
+        "• Los Angeles Maritime Museum (San Pedro, California)",
+        "• Maine Maritime Museum (Bath)",
+        "• The Mariners' Museum (Newport News, Virginia)",
+        "• Mystic Seaport (Mystic, Connecticut)",
+        "• North Carolina Maritime Museum (Beaufort)",
+        "• South Street Seaport Museum (New York)",
+        "• The Texas Maritime Museum (Rockport)"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "",
+      "pdf_page": 110,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p110.png"
+    },
+    {
+      "book_page": 111,
+      "printed_folio": 111,
+      "chapter": "Doing More Research",
+      "page_type": "resource_list",
+      "headings": [
+        "DVDs"
+      ],
+      "body_paragraphs": [
+        "There are some great DVDs about pirates. As with books, make sure the DVDs you watch for research are nonfiction!",
+        "Check your library or video store for these and other nonfiction titles about pirates:",
+        "• *Blackbeard: Terror at Sea* from National Geographic",
+        "• *The Pirate Code: Real Pirates* from National Geographic",
+        "• *The Pirate Ships*, The Great Ships series from History Channel"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small black-and-white illustration of a DVD disc next to the handwritten-style subheading 'DVDs'.",
+      "pdf_page": 111,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p111.png"
+    },
+    {
+      "book_page": 112,
+      "printed_folio": 112,
+      "chapter": "Doing More Research",
+      "page_type": "resource_list",
+      "headings": [
+        "The Internet"
+      ],
+      "body_paragraphs": [
+        "Many websites have facts about pirates. Some also have games and activities that can help make learning about pirates even more fun.",
+        "Ask your teacher or your parents to help you find more websites like these:",
+        "• nationalgeographic.com/features/97/pirates",
+        "• nationalgeographic.com/silverbank",
+        "• piratesinfo.com",
+        "• ukoln.ac.uk/services/treasure"
+      ],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Small black-and-white illustration of a desktop computer (tower, monitor, keyboard, and mouse) at top right next to the handwritten-style subheading 'The Internet' (top edge slightly cropped).",
+      "pdf_page": 112,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p112.png"
+    },
+    {
+      "book_page": 113,
+      "printed_folio": 113,
+      "chapter": "Doing More Research",
+      "page_type": "illustration_with_text",
+      "headings": [
+        "Good luck!"
+      ],
+      "body_paragraphs": [],
+      "sidebars": [],
+      "captions": [],
+      "illustration_notes": "Full-figure black-and-white illustration of Annie (left, with braids, backpack, and camera around her neck) and Jack (right, wearing glasses, backpack, camera around his neck, holding a pencil and small notebook) standing side by side beneath the handwritten-style message 'Good luck!'.",
+      "pdf_page": 113,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "scan_file": "scans_fixed/book_p113.png"
+    }
+  ]
+}

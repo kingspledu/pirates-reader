@@ -1,0 +1,1216 @@
+{
+  "source_pdf": "C:\\Users\\고보민\\Downloads\\antigravity\\fact tracker ninjas and samurai\\fact tracker pirates.pdf",
+  "total_pages": 113,
+  "swapped_pairs_count": 15,
+  "swapped_pages_count": 30,
+  "rotated_pages_count": 13,
+  "swapped_pairs": [
+    [
+      10,
+      11
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      18,
+      19
+    ],
+    [
+      28,
+      29
+    ],
+    [
+      30,
+      31
+    ],
+    [
+      34,
+      35
+    ],
+    [
+      36,
+      37
+    ],
+    [
+      38,
+      39
+    ],
+    [
+      42,
+      43
+    ],
+    [
+      46,
+      47
+    ],
+    [
+      48,
+      49
+    ],
+    [
+      56,
+      57
+    ],
+    [
+      58,
+      59
+    ],
+    [
+      96,
+      97
+    ],
+    [
+      100,
+      101
+    ]
+  ],
+  "rotations_ccw": {
+    "6": 90,
+    "8": 90,
+    "12": 90,
+    "26": 90,
+    "37": 90,
+    "40": 90,
+    "47": 90,
+    "52": 90,
+    "62": 90,
+    "64": 90,
+    "76": 90,
+    "86": 90,
+    "101": 90
+  },
+  "pages": [
+    {
+      "book_page": 1,
+      "pdf_page": 1,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p001.png",
+      "raw_file": "scans_raw/pdf_p001.png",
+      "width": 1356,
+      "height": 2000
+    },
+    {
+      "book_page": 2,
+      "pdf_page": 2,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p002.png",
+      "raw_file": "scans_raw/pdf_p002.png",
+      "width": 1313,
+      "height": 2000
+    },
+    {
+      "book_page": 3,
+      "pdf_page": 3,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p003.png",
+      "raw_file": "scans_raw/pdf_p003.png",
+      "width": 1291,
+      "height": 2000
+    },
+    {
+      "book_page": 4,
+      "pdf_page": 4,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p004.png",
+      "raw_file": "scans_raw/pdf_p004.png",
+      "width": 1280,
+      "height": 2000
+    },
+    {
+      "book_page": 5,
+      "pdf_page": 5,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p005.png",
+      "raw_file": "scans_raw/pdf_p005.png",
+      "width": 1301,
+      "height": 2000
+    },
+    {
+      "book_page": 6,
+      "pdf_page": 6,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "file": "scans_fixed/book_p006.png",
+      "raw_file": "scans_raw/pdf_p006.png",
+      "width": 1278,
+      "height": 2000
+    },
+    {
+      "book_page": 7,
+      "pdf_page": 7,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p007.png",
+      "raw_file": "scans_raw/pdf_p007.png",
+      "width": 1280,
+      "height": 2000
+    },
+    {
+      "book_page": 8,
+      "pdf_page": 8,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "file": "scans_fixed/book_p008.png",
+      "raw_file": "scans_raw/pdf_p008.png",
+      "width": 1306,
+      "height": 2000
+    },
+    {
+      "book_page": 9,
+      "pdf_page": 9,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p009.png",
+      "raw_file": "scans_raw/pdf_p009.png",
+      "width": 1307,
+      "height": 2000
+    },
+    {
+      "book_page": 10,
+      "pdf_page": 11,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p010.png",
+      "raw_file": "scans_raw/pdf_p011.png",
+      "width": 1306,
+      "height": 2000
+    },
+    {
+      "book_page": 11,
+      "pdf_page": 10,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p011.png",
+      "raw_file": "scans_raw/pdf_p010.png",
+      "width": 1302,
+      "height": 2000
+    },
+    {
+      "book_page": 12,
+      "pdf_page": 12,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "file": "scans_fixed/book_p012.png",
+      "raw_file": "scans_raw/pdf_p012.png",
+      "width": 1293,
+      "height": 2000
+    },
+    {
+      "book_page": 13,
+      "pdf_page": 13,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p013.png",
+      "raw_file": "scans_raw/pdf_p013.png",
+      "width": 1316,
+      "height": 2000
+    },
+    {
+      "book_page": 14,
+      "pdf_page": 14,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p014.png",
+      "raw_file": "scans_raw/pdf_p014.png",
+      "width": 1302,
+      "height": 2000
+    },
+    {
+      "book_page": 15,
+      "pdf_page": 15,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p015.png",
+      "raw_file": "scans_raw/pdf_p015.png",
+      "width": 1297,
+      "height": 2000
+    },
+    {
+      "book_page": 16,
+      "pdf_page": 17,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p016.png",
+      "raw_file": "scans_raw/pdf_p017.png",
+      "width": 1260,
+      "height": 1951
+    },
+    {
+      "book_page": 17,
+      "pdf_page": 16,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p017.png",
+      "raw_file": "scans_raw/pdf_p016.png",
+      "width": 1282,
+      "height": 1961
+    },
+    {
+      "book_page": 18,
+      "pdf_page": 19,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p018.png",
+      "raw_file": "scans_raw/pdf_p019.png",
+      "width": 1255,
+      "height": 1821
+    },
+    {
+      "book_page": 19,
+      "pdf_page": 18,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p019.png",
+      "raw_file": "scans_raw/pdf_p018.png",
+      "width": 1218,
+      "height": 1812
+    },
+    {
+      "book_page": 20,
+      "pdf_page": 20,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p020.png",
+      "raw_file": "scans_raw/pdf_p020.png",
+      "width": 1168,
+      "height": 1649
+    },
+    {
+      "book_page": 21,
+      "pdf_page": 21,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p021.png",
+      "raw_file": "scans_raw/pdf_p021.png",
+      "width": 1135,
+      "height": 1671
+    },
+    {
+      "book_page": 22,
+      "pdf_page": 22,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p022.png",
+      "raw_file": "scans_raw/pdf_p022.png",
+      "width": 1311,
+      "height": 2000
+    },
+    {
+      "book_page": 23,
+      "pdf_page": 23,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p023.png",
+      "raw_file": "scans_raw/pdf_p023.png",
+      "width": 1320,
+      "height": 2000
+    },
+    {
+      "book_page": 24,
+      "pdf_page": 24,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p024.png",
+      "raw_file": "scans_raw/pdf_p024.png",
+      "width": 1192,
+      "height": 1810
+    },
+    {
+      "book_page": 25,
+      "pdf_page": 25,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p025.png",
+      "raw_file": "scans_raw/pdf_p025.png",
+      "width": 1372,
+      "height": 2000
+    },
+    {
+      "book_page": 26,
+      "pdf_page": 26,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "file": "scans_fixed/book_p026.png",
+      "raw_file": "scans_raw/pdf_p026.png",
+      "width": 1276,
+      "height": 1976
+    },
+    {
+      "book_page": 27,
+      "pdf_page": 27,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p027.png",
+      "raw_file": "scans_raw/pdf_p027.png",
+      "width": 1346,
+      "height": 1891
+    },
+    {
+      "book_page": 28,
+      "pdf_page": 29,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p028.png",
+      "raw_file": "scans_raw/pdf_p029.png",
+      "width": 1292,
+      "height": 1945
+    },
+    {
+      "book_page": 29,
+      "pdf_page": 28,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p029.png",
+      "raw_file": "scans_raw/pdf_p028.png",
+      "width": 1319,
+      "height": 1975
+    },
+    {
+      "book_page": 30,
+      "pdf_page": 31,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p030.png",
+      "raw_file": "scans_raw/pdf_p031.png",
+      "width": 1299,
+      "height": 2000
+    },
+    {
+      "book_page": 31,
+      "pdf_page": 30,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p031.png",
+      "raw_file": "scans_raw/pdf_p030.png",
+      "width": 1317,
+      "height": 2000
+    },
+    {
+      "book_page": 32,
+      "pdf_page": 32,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p032.png",
+      "raw_file": "scans_raw/pdf_p032.png",
+      "width": 1271,
+      "height": 2000
+    },
+    {
+      "book_page": 33,
+      "pdf_page": 33,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p033.png",
+      "raw_file": "scans_raw/pdf_p033.png",
+      "width": 1293,
+      "height": 2000
+    },
+    {
+      "book_page": 34,
+      "pdf_page": 35,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p034.png",
+      "raw_file": "scans_raw/pdf_p035.png",
+      "width": 1258,
+      "height": 2000
+    },
+    {
+      "book_page": 35,
+      "pdf_page": 34,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p035.png",
+      "raw_file": "scans_raw/pdf_p034.png",
+      "width": 1301,
+      "height": 2000
+    },
+    {
+      "book_page": 36,
+      "pdf_page": 37,
+      "swapped": true,
+      "rotation_ccw": 90,
+      "file": "scans_fixed/book_p036.png",
+      "raw_file": "scans_raw/pdf_p037.png",
+      "width": 1278,
+      "height": 1879
+    },
+    {
+      "book_page": 37,
+      "pdf_page": 36,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p037.png",
+      "raw_file": "scans_raw/pdf_p036.png",
+      "width": 1325,
+      "height": 1915
+    },
+    {
+      "book_page": 38,
+      "pdf_page": 39,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p038.png",
+      "raw_file": "scans_raw/pdf_p039.png",
+      "width": 1259,
+      "height": 1955
+    },
+    {
+      "book_page": 39,
+      "pdf_page": 38,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p039.png",
+      "raw_file": "scans_raw/pdf_p038.png",
+      "width": 1222,
+      "height": 2000
+    },
+    {
+      "book_page": 40,
+      "pdf_page": 40,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "file": "scans_fixed/book_p040.png",
+      "raw_file": "scans_raw/pdf_p040.png",
+      "width": 1318,
+      "height": 2000
+    },
+    {
+      "book_page": 41,
+      "pdf_page": 41,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p041.png",
+      "raw_file": "scans_raw/pdf_p041.png",
+      "width": 1282,
+      "height": 2000
+    },
+    {
+      "book_page": 42,
+      "pdf_page": 43,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p042.png",
+      "raw_file": "scans_raw/pdf_p043.png",
+      "width": 1187,
+      "height": 1874
+    },
+    {
+      "book_page": 43,
+      "pdf_page": 42,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p043.png",
+      "raw_file": "scans_raw/pdf_p042.png",
+      "width": 1235,
+      "height": 1898
+    },
+    {
+      "book_page": 44,
+      "pdf_page": 44,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p044.png",
+      "raw_file": "scans_raw/pdf_p044.png",
+      "width": 1228,
+      "height": 1917
+    },
+    {
+      "book_page": 45,
+      "pdf_page": 45,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p045.png",
+      "raw_file": "scans_raw/pdf_p045.png",
+      "width": 1265,
+      "height": 1930
+    },
+    {
+      "book_page": 46,
+      "pdf_page": 47,
+      "swapped": true,
+      "rotation_ccw": 90,
+      "file": "scans_fixed/book_p046.png",
+      "raw_file": "scans_raw/pdf_p047.png",
+      "width": 1281,
+      "height": 2000
+    },
+    {
+      "book_page": 47,
+      "pdf_page": 46,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p047.png",
+      "raw_file": "scans_raw/pdf_p046.png",
+      "width": 1260,
+      "height": 2000
+    },
+    {
+      "book_page": 48,
+      "pdf_page": 49,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p048.png",
+      "raw_file": "scans_raw/pdf_p049.png",
+      "width": 1277,
+      "height": 2000
+    },
+    {
+      "book_page": 49,
+      "pdf_page": 48,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p049.png",
+      "raw_file": "scans_raw/pdf_p048.png",
+      "width": 1299,
+      "height": 2000
+    },
+    {
+      "book_page": 50,
+      "pdf_page": 50,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p050.png",
+      "raw_file": "scans_raw/pdf_p050.png",
+      "width": 1266,
+      "height": 2000
+    },
+    {
+      "book_page": 51,
+      "pdf_page": 51,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p051.png",
+      "raw_file": "scans_raw/pdf_p051.png",
+      "width": 1284,
+      "height": 2000
+    },
+    {
+      "book_page": 52,
+      "pdf_page": 52,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "file": "scans_fixed/book_p052.png",
+      "raw_file": "scans_raw/pdf_p052.png",
+      "width": 1290,
+      "height": 2000
+    },
+    {
+      "book_page": 53,
+      "pdf_page": 53,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p053.png",
+      "raw_file": "scans_raw/pdf_p053.png",
+      "width": 1284,
+      "height": 2000
+    },
+    {
+      "book_page": 54,
+      "pdf_page": 54,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p054.png",
+      "raw_file": "scans_raw/pdf_p054.png",
+      "width": 1265,
+      "height": 2000
+    },
+    {
+      "book_page": 55,
+      "pdf_page": 55,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p055.png",
+      "raw_file": "scans_raw/pdf_p055.png",
+      "width": 1353,
+      "height": 2000
+    },
+    {
+      "book_page": 56,
+      "pdf_page": 57,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p056.png",
+      "raw_file": "scans_raw/pdf_p057.png",
+      "width": 1268,
+      "height": 1966
+    },
+    {
+      "book_page": 57,
+      "pdf_page": 56,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p057.png",
+      "raw_file": "scans_raw/pdf_p056.png",
+      "width": 1353,
+      "height": 2000
+    },
+    {
+      "book_page": 58,
+      "pdf_page": 59,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p058.png",
+      "raw_file": "scans_raw/pdf_p059.png",
+      "width": 1267,
+      "height": 2000
+    },
+    {
+      "book_page": 59,
+      "pdf_page": 58,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p059.png",
+      "raw_file": "scans_raw/pdf_p058.png",
+      "width": 1331,
+      "height": 2000
+    },
+    {
+      "book_page": 60,
+      "pdf_page": 60,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p060.png",
+      "raw_file": "scans_raw/pdf_p060.png",
+      "width": 1264,
+      "height": 2000
+    },
+    {
+      "book_page": 61,
+      "pdf_page": 61,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p061.png",
+      "raw_file": "scans_raw/pdf_p061.png",
+      "width": 1327,
+      "height": 2000
+    },
+    {
+      "book_page": 62,
+      "pdf_page": 62,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "file": "scans_fixed/book_p062.png",
+      "raw_file": "scans_raw/pdf_p062.png",
+      "width": 1268,
+      "height": 2000
+    },
+    {
+      "book_page": 63,
+      "pdf_page": 63,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p063.png",
+      "raw_file": "scans_raw/pdf_p063.png",
+      "width": 1356,
+      "height": 2000
+    },
+    {
+      "book_page": 64,
+      "pdf_page": 64,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "file": "scans_fixed/book_p064.png",
+      "raw_file": "scans_raw/pdf_p064.png",
+      "width": 1296,
+      "height": 2000
+    },
+    {
+      "book_page": 65,
+      "pdf_page": 65,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p065.png",
+      "raw_file": "scans_raw/pdf_p065.png",
+      "width": 1330,
+      "height": 2000
+    },
+    {
+      "book_page": 66,
+      "pdf_page": 66,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p066.png",
+      "raw_file": "scans_raw/pdf_p066.png",
+      "width": 1294,
+      "height": 2000
+    },
+    {
+      "book_page": 67,
+      "pdf_page": 67,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p067.png",
+      "raw_file": "scans_raw/pdf_p067.png",
+      "width": 1283,
+      "height": 2000
+    },
+    {
+      "book_page": 68,
+      "pdf_page": 68,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p068.png",
+      "raw_file": "scans_raw/pdf_p068.png",
+      "width": 1256,
+      "height": 2000
+    },
+    {
+      "book_page": 69,
+      "pdf_page": 69,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p069.png",
+      "raw_file": "scans_raw/pdf_p069.png",
+      "width": 1379,
+      "height": 2000
+    },
+    {
+      "book_page": 70,
+      "pdf_page": 70,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p070.png",
+      "raw_file": "scans_raw/pdf_p070.png",
+      "width": 1291,
+      "height": 2000
+    },
+    {
+      "book_page": 71,
+      "pdf_page": 71,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p071.png",
+      "raw_file": "scans_raw/pdf_p071.png",
+      "width": 1336,
+      "height": 2000
+    },
+    {
+      "book_page": 72,
+      "pdf_page": 72,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p072.png",
+      "raw_file": "scans_raw/pdf_p072.png",
+      "width": 1282,
+      "height": 2000
+    },
+    {
+      "book_page": 73,
+      "pdf_page": 73,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p073.png",
+      "raw_file": "scans_raw/pdf_p073.png",
+      "width": 1319,
+      "height": 2000
+    },
+    {
+      "book_page": 74,
+      "pdf_page": 74,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p074.png",
+      "raw_file": "scans_raw/pdf_p074.png",
+      "width": 1291,
+      "height": 2000
+    },
+    {
+      "book_page": 75,
+      "pdf_page": 75,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p075.png",
+      "raw_file": "scans_raw/pdf_p075.png",
+      "width": 1315,
+      "height": 2000
+    },
+    {
+      "book_page": 76,
+      "pdf_page": 76,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "file": "scans_fixed/book_p076.png",
+      "raw_file": "scans_raw/pdf_p076.png",
+      "width": 1290,
+      "height": 2000
+    },
+    {
+      "book_page": 77,
+      "pdf_page": 77,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p077.png",
+      "raw_file": "scans_raw/pdf_p077.png",
+      "width": 1337,
+      "height": 2000
+    },
+    {
+      "book_page": 78,
+      "pdf_page": 78,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p078.png",
+      "raw_file": "scans_raw/pdf_p078.png",
+      "width": 1289,
+      "height": 2000
+    },
+    {
+      "book_page": 79,
+      "pdf_page": 79,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p079.png",
+      "raw_file": "scans_raw/pdf_p079.png",
+      "width": 1359,
+      "height": 2000
+    },
+    {
+      "book_page": 80,
+      "pdf_page": 80,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p080.png",
+      "raw_file": "scans_raw/pdf_p080.png",
+      "width": 1271,
+      "height": 2000
+    },
+    {
+      "book_page": 81,
+      "pdf_page": 81,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p081.png",
+      "raw_file": "scans_raw/pdf_p081.png",
+      "width": 1347,
+      "height": 2000
+    },
+    {
+      "book_page": 82,
+      "pdf_page": 82,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p082.png",
+      "raw_file": "scans_raw/pdf_p082.png",
+      "width": 1253,
+      "height": 2000
+    },
+    {
+      "book_page": 83,
+      "pdf_page": 83,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p083.png",
+      "raw_file": "scans_raw/pdf_p083.png",
+      "width": 1339,
+      "height": 2000
+    },
+    {
+      "book_page": 84,
+      "pdf_page": 84,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p084.png",
+      "raw_file": "scans_raw/pdf_p084.png",
+      "width": 1286,
+      "height": 2000
+    },
+    {
+      "book_page": 85,
+      "pdf_page": 85,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p085.png",
+      "raw_file": "scans_raw/pdf_p085.png",
+      "width": 1346,
+      "height": 2000
+    },
+    {
+      "book_page": 86,
+      "pdf_page": 86,
+      "swapped": false,
+      "rotation_ccw": 90,
+      "file": "scans_fixed/book_p086.png",
+      "raw_file": "scans_raw/pdf_p086.png",
+      "width": 1305,
+      "height": 2000
+    },
+    {
+      "book_page": 87,
+      "pdf_page": 87,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p087.png",
+      "raw_file": "scans_raw/pdf_p087.png",
+      "width": 1336,
+      "height": 2000
+    },
+    {
+      "book_page": 88,
+      "pdf_page": 88,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p088.png",
+      "raw_file": "scans_raw/pdf_p088.png",
+      "width": 1274,
+      "height": 2000
+    },
+    {
+      "book_page": 89,
+      "pdf_page": 89,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p089.png",
+      "raw_file": "scans_raw/pdf_p089.png",
+      "width": 1362,
+      "height": 2000
+    },
+    {
+      "book_page": 90,
+      "pdf_page": 90,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p090.png",
+      "raw_file": "scans_raw/pdf_p090.png",
+      "width": 1216,
+      "height": 1872
+    },
+    {
+      "book_page": 91,
+      "pdf_page": 91,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p091.png",
+      "raw_file": "scans_raw/pdf_p091.png",
+      "width": 1290,
+      "height": 1922
+    },
+    {
+      "book_page": 92,
+      "pdf_page": 92,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p092.png",
+      "raw_file": "scans_raw/pdf_p092.png",
+      "width": 1305,
+      "height": 2000
+    },
+    {
+      "book_page": 93,
+      "pdf_page": 93,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p093.png",
+      "raw_file": "scans_raw/pdf_p093.png",
+      "width": 1332,
+      "height": 2000
+    },
+    {
+      "book_page": 94,
+      "pdf_page": 94,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p094.png",
+      "raw_file": "scans_raw/pdf_p094.png",
+      "width": 1276,
+      "height": 1960
+    },
+    {
+      "book_page": 95,
+      "pdf_page": 95,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p095.png",
+      "raw_file": "scans_raw/pdf_p095.png",
+      "width": 1352,
+      "height": 2000
+    },
+    {
+      "book_page": 96,
+      "pdf_page": 97,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p096.png",
+      "raw_file": "scans_raw/pdf_p097.png",
+      "width": 1244,
+      "height": 1913
+    },
+    {
+      "book_page": 97,
+      "pdf_page": 96,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p097.png",
+      "raw_file": "scans_raw/pdf_p096.png",
+      "width": 1416,
+      "height": 2000
+    },
+    {
+      "book_page": 98,
+      "pdf_page": 98,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p098.png",
+      "raw_file": "scans_raw/pdf_p098.png",
+      "width": 1254,
+      "height": 1929
+    },
+    {
+      "book_page": 99,
+      "pdf_page": 99,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p099.png",
+      "raw_file": "scans_raw/pdf_p099.png",
+      "width": 1352,
+      "height": 1995
+    },
+    {
+      "book_page": 100,
+      "pdf_page": 101,
+      "swapped": true,
+      "rotation_ccw": 90,
+      "file": "scans_fixed/book_p100.png",
+      "raw_file": "scans_raw/pdf_p101.png",
+      "width": 1265,
+      "height": 1904
+    },
+    {
+      "book_page": 101,
+      "pdf_page": 100,
+      "swapped": true,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p101.png",
+      "raw_file": "scans_raw/pdf_p100.png",
+      "width": 1362,
+      "height": 1993
+    },
+    {
+      "book_page": 102,
+      "pdf_page": 102,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p102.png",
+      "raw_file": "scans_raw/pdf_p102.png",
+      "width": 1268,
+      "height": 1939
+    },
+    {
+      "book_page": 103,
+      "pdf_page": 103,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p103.png",
+      "raw_file": "scans_raw/pdf_p103.png",
+      "width": 1367,
+      "height": 2000
+    },
+    {
+      "book_page": 104,
+      "pdf_page": 104,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p104.png",
+      "raw_file": "scans_raw/pdf_p104.png",
+      "width": 1300,
+      "height": 2000
+    },
+    {
+      "book_page": 105,
+      "pdf_page": 105,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p105.png",
+      "raw_file": "scans_raw/pdf_p105.png",
+      "width": 1367,
+      "height": 2000
+    },
+    {
+      "book_page": 106,
+      "pdf_page": 106,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p106.png",
+      "raw_file": "scans_raw/pdf_p106.png",
+      "width": 1318,
+      "height": 2000
+    },
+    {
+      "book_page": 107,
+      "pdf_page": 107,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p107.png",
+      "raw_file": "scans_raw/pdf_p107.png",
+      "width": 1339,
+      "height": 2000
+    },
+    {
+      "book_page": 108,
+      "pdf_page": 108,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p108.png",
+      "raw_file": "scans_raw/pdf_p108.png",
+      "width": 1313,
+      "height": 2000
+    },
+    {
+      "book_page": 109,
+      "pdf_page": 109,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p109.png",
+      "raw_file": "scans_raw/pdf_p109.png",
+      "width": 1335,
+      "height": 2000
+    },
+    {
+      "book_page": 110,
+      "pdf_page": 110,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p110.png",
+      "raw_file": "scans_raw/pdf_p110.png",
+      "width": 1304,
+      "height": 2000
+    },
+    {
+      "book_page": 111,
+      "pdf_page": 111,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p111.png",
+      "raw_file": "scans_raw/pdf_p111.png",
+      "width": 1387,
+      "height": 2000
+    },
+    {
+      "book_page": 112,
+      "pdf_page": 112,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p112.png",
+      "raw_file": "scans_raw/pdf_p112.png",
+      "width": 1311,
+      "height": 2000
+    },
+    {
+      "book_page": 113,
+      "pdf_page": 113,
+      "swapped": false,
+      "rotation_ccw": 0,
+      "file": "scans_fixed/book_p113.png",
+      "raw_file": "scans_raw/pdf_p113.png",
+      "width": 1388,
+      "height": 2000
+    }
+  ]
+}

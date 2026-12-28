@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pirates — Character &amp; Background Consistency Bible</title>
+<style>
+  :root {
+    --bg: #f4f1ea;
+    --surface: #ffffff;
+    --surface-2: #eae5d9;
+    --text: #1b1a17;
+    --muted: #5c574d;
+    --border: #d9d2c2;
+    --accent: #1b5e7a;
+    --accent-soft: rgba(27, 94, 122, 0.12);
+    --gold: #a67628;
+    --shadow: 0 6px 24px rgba(20, 24, 30, 0.08);
+  }
+  [data-theme="dark"] {
+    --bg: #10141a;
+    --surface: #181e27;
+    --surface-2: #222a36;
+    --text: #f0eee9;
+    --muted: #9ea5b0;
+    --border: #2d3746;
+    --accent: #4aa3c8;
+    --accent-soft: rgba(74, 163, 200, 0.16);
+    --gold: #dfb25b;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+  header { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+  .topbar { max-width: 1360px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.05rem; }
+  .brand-badge { background: var(--accent); color: #fff; padding: 3px 9px; border-radius: 999px; font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; }
+  .nav-tabs { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tab-btn, .util-btn { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); padding: 7px 14px; border-radius: 999px; font-size: 0.86rem; font-weight: 600; cursor: pointer; text-decoration: none; transition: all 0.15s ease; }
+  .tab-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .tab-btn:hover:not(.active), .util-btn:hover { border-color: var(--accent); }
+  main { max-width: 1360px; margin: 0 auto; padding: 24px 20px 64px; }
+  .hero { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 24px 26px; box-shadow: var(--shadow); margin-bottom: 24px; }
+  .hero h1 { margin: 0 0 8px; font-size: 1.65rem; letter-spacing: -0.02em; }
+  .hero p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  .stats-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .stat-pill { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 8px 14px; font-size: 0.85rem; font-weight: 600; }
+  .stat-pill strong { color: var(--accent); }
+  .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+  .filter-group { display: flex; flex-wrap: wrap; gap: 6px; }
+  .filter-chip { border: 1px solid var(--border); background: var(--surface); color: var(--text); padding: 6px 13px; border-radius: 999px; font-size: 0.83rem; font-weight: 600; cursor: pointer; }
+  .filter-chip.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .search-input { border: 1px solid var(--border); background: var(--surface); color: var(--text); padding: 8px 14px; border-radius: 999px; font-size: 0.88rem; min-width: 240px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+  .card-img-wrap { position: relative; aspect-ratio: 16 / 9; background: #141820; cursor: zoom-in; overflow: hidden; }
+  .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.25s ease; }
+  .card-img-wrap:hover img { transform: scale(1.02); }
+  .card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+  .card-title { margin: 0; font-size: 1.08rem; font-weight: 800; }
+  .badge { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 0.74rem; font-weight: 700; background: var(--accent-soft); color: var(--accent); white-space: nowrap; }
+  .meta-line { font-size: 0.82rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 10px; }
+  .hist-note { font-size: 0.84rem; color: var(--text); background: var(--surface-2); border-left: 3px solid var(--gold); padding: 8px 10px; border-radius: 6px; }
+  .token-box { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.76rem; color: var(--muted); background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; max-height: 76px; overflow-y: auto; }
+  .card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px; }
+  .btn-sm { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); padding: 6px 11px; border-radius: 8px; font-size: 0.78rem; font-weight: 600; cursor: pointer; text-decoration: none; }
+  .btn-sm:hover { border-color: var(--accent); color: var(--accent); }
+  .pages-list { display: flex; flex-wrap: wrap; gap: 4px; }
+  .page-tag { font-size: 0.73rem; padding: 2px 7px; border-radius: 6px; background: var(--surface-2); border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+  .lineup-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); margin-bottom: 24px; }
+  .lineup-card h2 { margin: 0; padding: 16px 20px; font-size: 1.12rem; border-bottom: 1px solid var(--border); }
+  .lineup-card img { width: 100%; display: block; cursor: zoom-in; }
+  .scale-chart { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; box-shadow: var(--shadow); }
+  .scale-bars { display: flex; align-items: flex-end; gap: 8px; height: 240px; padding-top: 24px; overflow-x: auto; }
+  .bar-col { flex: 1 0 42px; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; gap: 5px; }
+  .bar-val { font-size: 0.72rem; font-weight: 700; color: var(--accent); }
+  .bar-fill { width: 24px; border-radius: 6px 6px 0 0; background: linear-gradient(180deg, var(--accent), var(--gold)); }
+  .bar-name { font-size: 0.68rem; color: var(--muted); text-align: center; writing-mode: vertical-rl; transform: rotate(180deg); max-height: 82px; overflow: hidden; }
+  .rules-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
+  .rule-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow); }
+  .rule-card h3 { margin: 0 0 6px; font-size: 0.98rem; color: var(--accent); }
+  .rule-card p { margin: 0; font-size: 0.86rem; color: var(--muted); }
+  .lightbox { position: fixed; inset: 0; background: rgba(10, 12, 16, 0.92); z-index: 100; display: none; align-items: center; justify-content: center; padding: 20px; }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 96vw; max-height: 88vh; object-fit: contain; border-radius: 10px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6); }
+  .lightbox-close { position: fixed; top: 18px; right: 22px; background: rgba(255, 255, 255, 0.14); color: #fff; border: 1px solid rgba(255, 255, 255, 0.28); border-radius: 999px; padding: 8px 16px; font-weight: 700; cursor: pointer; }
+  .lightbox-caption { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.72); color: #fff; padding: 8px 16px; border-radius: 999px; font-size: 0.88rem; }
+  .hidden { display: none !important; }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <div class="brand">
+      <span>🏴‍☠️ Pirates</span>
+      <span class="brand-badge">Consistency Bible</span>
+    </div>
+    <nav class="nav-tabs">
+      <button class="tab-btn active" data-view="characters">캐릭터 (24)</button>
+      <button class="tab-btn" data-view="lineups">키 비교 라인업 (2)</button>
+      <button class="tab-btn" data-view="backgrounds">배경 4뷰 (20)</button>
+      <button class="tab-btn" data-view="history">역사 고증 규칙</button>
+      <a class="util-btn" href="index.html">📖 읽기 웹사이트 ↗</a>
+      <button class="util-btn" id="themeBtn">☀️ 라이트 모드</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Magic Tree House Fact Tracker: <em>Pirates</em> — 전체 캐릭터 &amp; 모든 배경 일관성 바이블</h1>
+    <p>원서 113쪽(좌우 15쌍·회전 13쪽 보정 완료) 전수 추출 기반 · 실사 35mm Kodak 필름 고정 · 대항해·해적 황금기 역사 고증 검증 완료 (46종 시트)</p>
+    <div class="stats-row">
+      <div class="stat-pill">등장인물 단독 시트: <strong>24명</strong></div>
+      <div class="stat-pill">키 비교 라인업: <strong>2종 (188cm → 122cm)</strong></div>
+      <div class="stat-pill">핵심 배경 4뷰 시트: <strong>20곳</strong></div>
+      <div class="stat-pill">역사 고증 QA: <strong>바이킹 뿔 없는 투구 · 실제 17~18세기 선원복 · 시대별 범선 검증</strong></div>
+    </div>
+  </section>
+
+  <section id="view-characters">
+    <div class="filter-bar">
+      <div class="filter-group" id="charFilters"></div>
+      <input type="search" class="search-input" id="charSearch" placeholder="캐릭터 이름 · 시대 · 복식 검색..." />
+    </div>
+    <div class="grid" id="charGrid"></div>
+  </section>
+
+  <section id="view-lineups" class="hidden">
+    <div class="lineup-card">
+      <h2>Height Lineup 1 — Golden Age Captains, Explorers &amp; Officers (188cm → 174cm, 좌→우 내림차순)</h2>
+      <img src="assets/lineups/lineup_1_golden_age_captains.jpg" alt="Height Lineup 1" data-lightbox="assets/lineups/lineup_1_golden_age_captains.jpg" data-caption="Height Lineup 1 — Golden Age Captains, Explorers &amp; Officers (188cm → 174cm)" />
+    </div>
+    <div class="lineup-card">
+      <h2>Height Lineup 2 — Buccaneers, World Pirates, Heroines &amp; Guides (173cm → 122cm, 좌→우 내림차순)</h2>
+      <img src="assets/lineups/lineup_2_world_pirates_guides.jpg" alt="Height Lineup 2" data-lightbox="assets/lineups/lineup_2_world_pirates_guides.jpg" data-caption="Height Lineup 2 — Buccaneers, World Pirates, Heroines &amp; Guides (173cm → 122cm)" />
+    </div>
+    <div class="scale-chart">
+      <h2 style="margin:0 0 8px;font-size:1.08rem;">전체 24명 신장(cm) 비교 스케일표</h2>
+      <div class="scale-bars" id="scaleBars"></div>
+    </div>
+  </section>
+
+  <section id="view-backgrounds" class="hidden">
+    <div class="filter-bar">
+      <div class="filter-group" id="bgFilters"></div>
+      <input type="search" class="search-input" id="bgSearch" placeholder="배경 이름 · 시대 · 선박/해역 검색..." />
+    </div>
+    <div class="grid" id="bgGrid"></div>
+  </section>
+
+  <section id="view-history" class="hidden">
+    <div class="rules-grid">
+      <div class="rule-card"><h3>1. 실제 17~18세기 선원·해적 복식 고증</h3><p>할리우드식 광택 가죽코트·만화 안대/갈고리 클리셰를 배제하고, 실제 리넨 셔츠·울 재킷(roundabout)·캔버스 바지(slops)·삼각모/반다나·버커니어 맨발을 고증했습니다.</p></div>
+      <div class="rule-card"><h3>2. 시대별 복식·투구 철저 구분</h3><p>바이킹은 반드시 뿔 없는 철제 투구(Spangenhelm)를 착용하며, 고대 그리스·로마 튜닉, 바르바리 터번, 명·청 중국 정크선 우임 복식, 엘리자베스 튜더 러프 칼라를 엄격히 구분했습니다.</p></div>
+      <div class="rule-card"><h3>3. 시대별 범선 구조 정밀 고증</h3><p>고대 갤리, 바이킹 롱보트, 중국 정크, 1492 카라벨, 슬루프(1돛)·스쿠너/브리건틴(2돛)·바크(3돛), 영국 전열함(맨오브워), 19세기 외륜 증기 군함을 정확히 구분했습니다.</p></div>
+      <div class="rule-card"><h3>4. 단발 화기·선상 무기 고증</h3><p>너클가드 철제 커틀러스, 단발 플린트락 권총·머스킷(리볼버 금지), 철제 갈고리(grappling irons), 4바퀴 나무 포가 대포 등 황금기 실제 무장을 적용했습니다.</p></div>
+      <div class="rule-card"><h3>5. Jack &amp; Annie 해적편 여름 복장</h3><p>얼굴·연령·신장(130cm/122cm)은 시리즈 전체와 동일하게 유지하되, 해변·항해 콘셉트에 맞춘 여름 캐주얼 복장으로 신규 턴어라운드를 고정했습니다.</p></div>
+      <div class="rule-card"><h3>6. v4 고속 3×2(1:1) · 시네마틱 화각</h3><p>Phase 3에서 500개 전체 장면(483문장 + 17전면 삽화)을 3×2(좌측 84% 6패널 1:1 + 우측 16% 순백 여백) 및 연속 동일 화각 0% 규칙으로 제작합니다.</p></div>
+    </div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <button class="lightbox-close" onclick="closeLightbox(event, true)">✕ 닫기</button>
+  <img id="lightboxImg" src="" alt="" />
+  <div class="lightbox-caption" id="lightboxCap"></div>
+</div>
+
+<script src="data/consistency_bundle.js?v=1"></script>
+<script>
+const chars = window.CONSISTENCY_DATA.characters;
+const bgs = window.CONSISTENCY_DATA.backgrounds;
+let activeCharGroup = 'ALL';
+let activeBgEra = 'ALL';
+
+const themeBtn = document.getElementById('themeBtn');
+const savedTheme = localStorage.getItem('pr_theme') || 'dark';
+document.documentElement.setAttribute('data-theme', savedTheme);
+themeBtn.textContent = savedTheme === 'dark' ? '☀️ 라이트 모드' : '🌙 다크 모드';
+themeBtn.onclick = () => {
+  const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', cur);
+  localStorage.setItem('pr_theme', cur);
+  themeBtn.textContent = cur === 'dark' ? '☀️ 라이트 모드' : '🌙 다크 모드';
+};
+
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const view = btn.dataset.view;
+    ['characters', 'lineups', 'backgrounds', 'history'].forEach(v => {
+      document.getElementById('view-' + v).classList.toggle('hidden', v !== view);
+    });
+  };
+});
+
+function escHtml(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function copyText(text, btn) {
+  navigator.clipboard.writeText(text).then(() => {
+    const old = btn.textContent;
+    btn.textContent = '✓ 복사됨';
+    setTimeout(() => (btn.textContent = old), 1400);
+  });
+}
+function openLightbox(src, cap) {
+  document.getElementById('lightboxImg').src = src;
+  document.getElementById('lightboxCap').textContent = cap;
+  document.getElementById('lightbox').classList.add('open');
+}
+function closeLightbox(e, force) {
+  if (force || e.target.id === 'lightbox') document.getElementById('lightbox').classList.remove('open');
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(e, true); });
+
+document.addEventListener('click', e => {
+  const lb = e.target.closest('[data-lightbox]');
+  if (lb) { openLightbox(lb.dataset.lightbox, lb.dataset.caption || ''); return; }
+  const cp = e.target.closest('[data-copy-type]');
+  if (cp) {
+    const item = cp.dataset.copyType === 'char' ? chars.find(x => x.id === cp.dataset.copyId) : bgs.find(x => x.id === cp.dataset.copyId);
+    if (item) copyText(item.prompt_token, cp);
+  }
+});
+
+const charGroups = ['ALL', ...new Set(chars.map(c => c.group))];
+const cfEl = document.getElementById('charFilters');
+charGroups.forEach(g => {
+  const b = document.createElement('button');
+  b.className = 'filter-chip' + (g === 'ALL' ? ' active' : '');
+  b.textContent = g === 'ALL' ? `전체 (${chars.length})` : `${g} (${chars.filter(c => c.group === g).length})`;
+  b.onclick = () => {
+    activeCharGroup = g;
+    cfEl.querySelectorAll('.filter-chip').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    renderChars();
+  };
+  cfEl.appendChild(b);
+});
+
+function renderChars() {
+  const q = document.getElementById('charSearch').value.trim().toLowerCase();
+  const list = chars.filter(c => {
+    if (activeCharGroup !== 'ALL' && c.group !== activeCharGroup) return false;
+    if (!q) return true;
+    return (c.name + ' ' + c.era + ' ' + c.historical_notes + ' ' + c.prompt_token).toLowerCase().includes(q);
+  });
+  document.getElementById('charGrid').innerHTML = list.map(c => {
+    const imgPath = `assets/characters/${c.id}.jpg`;
+    const cap = `${c.name} (${c.height_cm}cm · ${c.era})`;
+    return `
+    <article class="card">
+      <div class="card-img-wrap" data-lightbox="${escHtml(imgPath)}" data-caption="${escHtml(cap)}">
+        <img loading="lazy" src="${escHtml(imgPath)}" alt="${escHtml(c.name)}" />
+      </div>
+      <div class="card-body">
+        <div class="card-head"><h3 class="card-title">${escHtml(c.name)}</h3><span class="badge">${c.height_cm} cm</span></div>
+        <div class="meta-line"><span>🏷️ ${escHtml(c.group)}</span><span>🕰️ ${escHtml(c.era)}</span><span>👤 ${escHtml(c.age)}</span></div>
+        <div class="hist-note">${escHtml(c.historical_notes)}</div>
+        <div class="token-box">${escHtml(c.prompt_token)}</div>
+        <div class="pages-list">
+          ${c.pages.slice(0, 10).map(p => `<a class="page-tag" href="index.html#page=${p}">p.${p}</a>`).join('')}
+          ${c.pages.length > 10 ? `<span class="page-tag">+${c.pages.length - 10}</span>` : ''}
+        </div>
+        <div class="card-actions">
+          <button class="btn-sm" data-copy-type="char" data-copy-id="${escHtml(c.id)}">📋 영문 토큰 복사</button>
+          <button class="btn-sm" data-lightbox="${escHtml(imgPath)}" data-caption="${escHtml(cap)}">🔍 고해상도 보기</button>
+        </div>
+      </div>
+    </article>`;
+  }).join('');
+}
+document.getElementById('charSearch').oninput = renderChars;
+renderChars();
+
+const sortedH = [...chars].sort((a, b) => b.height_cm - a.height_cm);
+document.getElementById('scaleBars').innerHTML = sortedH.map(c => {
+  const pct = Math.round(((c.height_cm - 100) / 96) * 100);
+  return `<div class="bar-col" title="${c.name}: ${c.height_cm}cm"><div class="bar-val">${c.height_cm}</div><div class="bar-fill" style="height:${Math.max(18, pct)}%"></div><div class="bar-name">${c.name.split('(')[0].trim()}</div></div>`;
+}).join('');
+
+const bgEras = ['ALL', 'Golden Age / Caribbean', 'Ancient / Viking / World', '19th Century / Modern'];
+function matchEra(bg, cat) {
+  if (cat === 'ALL') return true;
+  const e = bg.era.toLowerCase();
+  if (cat === 'Ancient / Viking / World') return e.includes('ancient') || e.includes('viking') || e.includes('barbary') || e.includes('far east') || e.includes('1492') || e.includes('elizabethan');
+  if (cat === '19th Century / Modern') return e.includes('19th') || e.includes('1984') || e.includes('modern') || e.includes('1883');
+  return e.includes('golden') || e.includes('caribbean') || e.includes('1660') || e.includes('1701') || e.includes('royal navy');
+}
+const bfEl = document.getElementById('bgFilters');
+bgEras.forEach(cat => {
+  const b = document.createElement('button');
+  b.className = 'filter-chip' + (cat === 'ALL' ? ' active' : '');
+  b.textContent = `${cat} (${bgs.filter(x => matchEra(x, cat)).length})`;
+  b.onclick = () => {
+    activeBgEra = cat;
+    bfEl.querySelectorAll('.filter-chip').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    renderBgs();
+  };
+  bfEl.appendChild(b);
+});
+
+function renderBgs() {
+  const q = document.getElementById('bgSearch').value.trim().toLowerCase();
+  const list = bgs.filter(b => {
+    if (!matchEra(b, activeBgEra)) return false;
+    if (!q) return true;
+    return (b.name + ' ' + b.era + ' ' + b.description + ' ' + b.prompt_token).toLowerCase().includes(q);
+  });
+  document.getElementById('bgGrid').innerHTML = list.map(b => {
+    const imgPath = `assets/backgrounds/${b.id}.jpg`;
+    const cap = `${b.name} (${b.era})`;
+    return `
+    <article class="card">
+      <div class="card-img-wrap" data-lightbox="${escHtml(imgPath)}" data-caption="${escHtml(cap)}">
+        <img loading="lazy" src="${escHtml(imgPath)}" alt="${escHtml(b.name)}" />
+      </div>
+      <div class="card-body">
+        <div class="card-head"><h3 class="card-title">${escHtml(b.name)}</h3><span class="badge">${escHtml(b.era)}</span></div>
+        <div class="hist-note">${escHtml(b.description)}</div>
+        <div class="token-box">${escHtml(b.prompt_token)}</div>
+        <div class="pages-list">${b.pages.map(p => `<a class="page-tag" href="index.html#page=${p}">p.${p}</a>`).join('')}</div>
+        <div class="card-actions">
+          <button class="btn-sm" data-copy-type="bg" data-copy-id="${escHtml(b.id)}">📋 영문 토큰 복사</button>
+          <button class="btn-sm" data-lightbox="${escHtml(imgPath)}" data-caption="${escHtml(cap)}">🔍 고해상도 보기</button>
+        </div>
+      </div>
+    </article>`;
+  }).join('');
+}
+document.getElementById('bgSearch').oninput = renderBgs;
+renderBgs();
+</script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+scans_raw/
+scans_fixed/
+data/chunk_*.json
+*.tmp
+__pycache__/

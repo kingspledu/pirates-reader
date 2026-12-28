@@ -1,0 +1,167 @@
+{
+  "book_title": "Magic Tree House Fact Tracker: Pirates",
+  "style_lock": "Photorealistic 35mm Kodak film still, authentic historical maritime architecture, ships, and seascapes, no text, no watermarks, no modern clutter in historical scenes",
+  "total_backgrounds": 20,
+  "backgrounds": [
+    {
+      "id": "bg_greek_mediterranean_galley",
+      "name": "Ancient Greek Coast & Oared Galley",
+      "era": "Ancient Greece & Rome (1000–67 B.C.)",
+      "pages": [15, 16, 17, 54],
+      "description": "Sun-drenched rocky Aegean islands, deep cobalt Mediterranean water, and a wooden ancient Greek/Roman galley with single striped square sail and banks of oars.",
+      "prompt_token": "Sun-drenched rocky Aegean Mediterranean coastline with limestone coves, deep blue sea, and an authentic wooden ancient Greek oared galley with a weathered striped square linen sail and long rowing oars"
+    },
+    {
+      "id": "bg_viking_coast_longboat",
+      "name": "Northern European Coast & Viking Longboats",
+      "era": "Viking Age (700–1100 A.D.)",
+      "pages": [18, 19],
+      "description": "Misty rugged northern European fjord and shingle beach with clinker-built Norse dragon-prow longboats beached near timber-and-thatch coastal village huts.",
+      "prompt_token": "Misty rugged northern European coastal beach under cool overcast sky, clinker-built wooden Viking longboats with carved dragon prows and round shields along the gunwales landing near weathered timber coastal cottages"
+    },
+    {
+      "id": "bg_barbary_coast_galley",
+      "name": "North African Barbary Coast & Lateen Galley",
+      "era": "16th–19th Century (Barbary States)",
+      "pages": [20, 21, 55, 56, 100, 101, 102],
+      "description": "Sun-bleached stone fortress harbor of North Africa overlooking warm Mediterranean waters with fast lateen-rigged Barbary corsair galleys.",
+      "prompt_token": "Sun-baked North African Barbary Coast stone fortress harbor overlooking turquoise Mediterranean seas, with a long wooden lateen-rigged corsair galley crowded with oarsmen sailing offshore"
+    },
+    {
+      "id": "bg_south_china_sea_junks",
+      "name": "South China Sea & Chinese Pirate Junks",
+      "era": "1600s–1849 (Far East Seas)",
+      "pages": [21, 22, 101, 102],
+      "description": "Misty karst coastal waters of the South China Sea filled with authentic multi-masted wooden Chinese junks featuring bamboo-battened lug sails.",
+      "prompt_token": "Atmospheric misty South China Sea coastline framed by steep emerald coastal islands, featuring authentic multi-masted wooden Chinese sailing junks with ribbed bamboo-battened lug sails"
+    },
+    {
+      "id": "bg_columbus_caravel_caribbean",
+      "name": "1492 Explorer Caravel Deck & New World Sea",
+      "era": "1492 (Age of Exploration)",
+      "pages": [26, 27, 28, 29],
+      "description": "Weathered oak deck and rail of a 1492 Spanish caravel with hemp rigging, billowed square canvas sails, brass lantern, and lush green Caribbean islands on the horizon.",
+      "prompt_token": "Weathered oak deck and timber railing of a 1492 Spanish caravel at sea, thick hemp rigging, hanging brass ship lantern, billowing cream canvas sails, and lush tropical Caribbean island peaks on the sunlit horizon"
+    },
+    {
+      "id": "bg_buccaneer_island_camp",
+      "name": "Caribbean Buccaneer Island Camp & Boucan Grill",
+      "era": "1630s–1680s (Caribbean)",
+      "pages": [29, 30, 31, 34, 35],
+      "description": "Palm-fringed Caribbean cove with rough canvas lean-tos, wooden dugout canoes pulled onto sand, and a smoky green-wood boucan rack roasting wild meat over glowing embers.",
+      "prompt_token": "Wild palm-fringed Caribbean island cove with rough canvas camp shelters, carved wooden dugout canoes on the sandy shore, and a rustic green-wood boucan grilling frame smoking over a driftwood campfire"
+    },
+    {
+      "id": "bg_tudor_palace_hall",
+      "name": "Queen Elizabeth I's Tudor Palace Hall",
+      "era": "Elizabethan Era (1581)",
+      "pages": [32, 33, 40, 41],
+      "description": "Grand oak-paneled Elizabethan palace audience hall with tall leaded-glass windows, tapestries, stone floor, and gilded royal dais.",
+      "prompt_token": "Grand 16th-century Elizabethan English palace hall with tall mullioned leaded-glass windows, rich woven wall tapestries, dark oak wainscoting, sunlit stone floor, and royal crimson dais"
+    },
+    {
+      "id": "bg_pirate_ship_deck_rigging",
+      "name": "Golden Age Pirate Ship Deck & Rigging",
+      "era": "Golden Age of Piracy (1690–1730)",
+      "pages": [12, 36, 37, 46, 47, 48, 49, 52, 53, 62, 63, 64, 65, 66, 67, 68, 69, 71, 72],
+      "description": "Salt-bleached oak main deck of a Golden Age sailing vessel with heavy tarred hemp rigging, towering pine masts, coiled ropes, iron cannons on wooden carriages, and ocean spray.",
+      "prompt_token": "Authentic salt-bleached oak main deck of an 18th-century wooden sailing pirate ship with towering pine masts, tarred hemp ratline rigging, coiled ropes, cast-iron naval cannons on wooden wheeled carriages, and deep Atlantic swells"
+    },
+    {
+      "id": "bg_sailing_ships_open_sea",
+      "name": "Open Ocean Sailing Ships (Sloop, Schooner, Barque)",
+      "era": "Golden Age of Piracy (1690–1810)",
+      "pages": [56, 57, 58, 59, 60, 61],
+      "description": "Dramatic open turquoise-and-indigo ocean waters with swift wooden sailing vessels (one-masted sloop, two-masted schooner/brigantine, three-masted barque) under full stitched canvas sail.",
+      "prompt_token": "Expansive sunlit open Atlantic and Caribbean sea swells with authentic 18th-century wooden sailing ships (agile single-masted sloop and multi-masted barque) leaning into trade winds under billowing stitched canvas sails"
+    },
+    {
+      "id": "bg_buccaneer_tavern_port_royal",
+      "name": "Port Royal Stone Tavern & Harbor",
+      "era": "1660s–1720s (Jamaica / Caribbean)",
+      "pages": [42, 43],
+      "description": "Dimly lit colonial stone-and-timber harbor tavern with oak barrels, weathered wooden benches, tallow candles, sea charts, and wooden ship masts visible outside the shuttered window.",
+      "prompt_token": "Atmospheric 17th-century Caribbean colonial stone-and-timber harbor tavern interior with heavy oak rum barrels, rough-hewn wooden tables, flickering tallow candles, brass spyglass, and sailing ship masts beyond open wooden shutters"
+    },
+    {
+      "id": "bg_english_courtroom_1701",
+      "name": "18th-Century English Maritime Courtroom",
+      "era": "1701 (Old Bailey, London)",
+      "pages": [14, 38, 44, 45],
+      "description": "Solemn dark-oak paneled 1700s London courtroom with elevated judge's bench, wooden prisoner's dock, quill pens, parchment records, and high dusty windows.",
+      "prompt_token": "Solemn early-18th-century London maritime courtroom with dark oak paneling, elevated magistrate bench, wooden prisoner's dock, parchment scrolls and quill pens, with dramatic shafts of cool daylight from tall arched windows"
+    },
+    {
+      "id": "bg_caribbean_beach_anchored",
+      "name": "Tropical Caribbean Island Beach & Anchored Ship",
+      "era": "Golden Age of Piracy (1700–1730)",
+      "pages": [50, 51, 82],
+      "description": "Golden sandy Caribbean beach fringed with sea grapes and coconut palms, gentle surf, and a wooden pirate sloop anchored in the turquoise bay offshore.",
+      "prompt_token": "Sunlit tropical Caribbean sandy shoreline lined with wind-bent palms and coastal rocks, gentle turquoise surf, and a weathered wooden 1720s pirate sloop anchored offshore under trade-wind clouds"
+    },
+    {
+      "id": "bg_below_deck_hammocks",
+      "name": "Below Deck Ship Quarters & Canvas Hammocks",
+      "era": "Golden Age of Piracy (1700–1730)",
+      "pages": [70, 71, 74, 75],
+      "description": "Cramped low-ceilinged wooden berth deck inside a sailing ship with heavy oak ribs, swaying canvas hammocks, wooden sea chests, barrels of hardtack, and warm swinging lantern light.",
+      "prompt_token": "Cramped authentic wooden berth deck below deck on an 18th-century sailing ship, heavy curved oak hull beams, slung off-white canvas hammocks, oak provisions barrels, and warm amber light from a swinging brass oil lantern"
+    },
+    {
+      "id": "bg_deserted_marooning_island",
+      "name": "Deserted Rocky Marooning Island",
+      "era": "Golden Age of Piracy (1700–1730)",
+      "pages": [72, 73],
+      "description": "Tiny barren sun-scorched coral-and-sand cay surrounded by endless empty ocean, with the tiny white sails of a departing pirate ship fading on the distant horizon.",
+      "prompt_token": "Tiny desolate sun-scorched barren sand-and-coral island stranded in endless empty blue ocean, scrubby dry grass, crashing surf, and the tiny distant white sails of a departing sailing ship on the horizon"
+    },
+    {
+      "id": "bg_treasure_hold_booty",
+      "name": "Ship Captain's Cabin & Divided Booty",
+      "era": "Golden Age of Piracy (1700–1730)",
+      "pages": [76, 77, 78, 79, 80, 81],
+      "description": "Timbered stern cabin with paned stern windows, oak table heaped with hammered Spanish gold doubloons, silver pieces of eight, spice crates, rolled silk, and a wooden apothecary medicine chest.",
+      "prompt_token": "Dimly lit wooden stern cabin of an 18th-century pirate vessel with leaded stern windows overlooking the sea, weathered oak table holding hammered Spanish gold doubloons, silver pieces of eight, wooden apothecary medicine chest, and iron-bound sea chest"
+    },
+    {
+      "id": "bg_ocean_floor_shipwreck",
+      "name": "Ocean Floor Shipwreck (Whydah & Queen Anne's Revenge)",
+      "era": "1984–1996 (Underwater Archaeology)",
+      "pages": [83, 84, 85],
+      "description": "Sun-dappled deep blue-green Atlantic seabed off Massachusetts/North Carolina with barnacle-encrusted wooden shipwreck timbers, sunken iron cannons, bronze ship bell, and scattered historic coins.",
+      "prompt_token": "Atmospheric underwater ocean floor off the Atlantic coast bathed in shafts of blue-green sunlight, showing barnacle-encrusted sunken wooden shipwreck timbers, coral-covered cast-iron cannons, a weathered bronze ship bell, and scattered silver coins on the sandy seabed"
+    },
+    {
+      "id": "bg_sea_battle_boarding",
+      "name": "Ship-to-Ship Sea Battle & Boarding Decks",
+      "era": "Golden Age of Piracy (1700–1730)",
+      "pages": [86, 87, 88, 89, 90, 91, 92, 93, 94, 95],
+      "description": "Two wooden sailing ships locked hull-to-hull by iron grappling hooks amid billowing black-powder cannon smoke, tangled hemp rigging, splintered railings, and black Jolly Roger flags overhead.",
+      "prompt_token": "Dramatic 18th-century naval engagement with two wooden sailing ships locked side-by-side by iron grappling hooks and ropes, dense billowing white-and-gray black-powder cannon smoke, tangled rigging, and a weathered black pirate flag snapping in the wind"
+    },
+    {
+      "id": "bg_british_man_of_war",
+      "name": "British Royal Navy Man-of-War Warship",
+      "era": "1720s–1816 (Royal Navy)",
+      "pages": [95, 96, 97, 98, 99],
+      "description": "Towering multi-deck British Royal Navy man-of-war warship with gleaming double rows of open cannon gunports, towering square-rigged masts, and British naval ensign.",
+      "prompt_token": "Imposing towering 18th-century British Royal Navy multi-deck wooden man-of-war warship cutting through choppy gray-blue ocean swells, double rows of open cannon gunports, massive square-rigged canvas sails, and British naval ensign fluttering"
+    },
+    {
+      "id": "bg_steamship_19c_ocean",
+      "name": "19th-Century Naval Steamship at Sea",
+      "era": "1816–1856 (19th Century)",
+      "pages": [101, 102],
+      "description": "Choppy open sea with a heavily armed mid-19th-century paddle-wheel naval steamship belching dark coal smoke from a tall iron funnel while overtaking small wooden sailing craft.",
+      "prompt_token": "Choppy mid-19th-century ocean waters featuring a powerful early naval paddle-wheel steamship with tall iron smokestack trailing dark coal smoke, churning wooden side paddle wheels, and auxiliary sails cutting through foaming waves"
+    },
+    {
+      "id": "bg_maritime_museum_adventure",
+      "name": "Maritime Museum & Literary Pirate Coast (Treasure Island)",
+      "era": "1883–Modern",
+      "pages": [103, 104, 105, 106, 109, 110],
+      "description": "Dramatic rocky misty literary pirate island shore evoking Treasure Island alongside a warm timber-and-glass maritime museum gallery displaying model sailing ships, brass compasses, and spyglasses.",
+      "prompt_token": "Warm sunlit maritime museum gallery showcasing detailed wooden sailing ship models, antique brass compasses, nautical charts, and historic spyglasses in glass cases, alongside dramatic rocky misty coastal cliffs overlooking the sea"
+    }
+  ]
+}
