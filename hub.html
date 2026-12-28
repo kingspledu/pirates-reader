@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pirates — Complete Production &amp; Reproduction Hub</title>
+<style>
+  :root {
+    --bg: #111317;
+    --surface: #1a1d24;
+    --surface-2: #242833;
+    --text: #f0eee9;
+    --muted: #a4a096;
+    --border: #2f3441;
+    --accent: #4aa3c8;
+    --accent-soft: rgba(74, 163, 200, 0.16);
+    --gold: #dfb464;
+    --green: #4ecb8d;
+  }
+  [data-theme="light"] {
+    --bg: #f6f3eb;
+    --surface: #ffffff;
+    --surface-2: #ece7da;
+    --text: #1c1a17;
+    --muted: #655f54;
+    --border: #dcd5c5;
+    --accent: #1b5e7a;
+    --accent-soft: rgba(27, 94, 122, 0.12);
+    --gold: #a67c2e;
+    --green: #1f8a55;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: color-mix(in srgb, var(--surface) 92%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .brand { font-weight: 800; font-size: 1.02rem; display: flex; align-items: center; gap: 8px; }
+  .pill-badge {
+    background: var(--accent);
+    color: #fff;
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+  }
+  .nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 0.84rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  main { max-width: 1240px; margin: 0 auto; padding: 28px 20px 72px; }
+  .hero {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px 30px;
+    margin-bottom: 26px;
+  }
+  .hero h1 { margin: 0 0 8px; font-size: 1.75rem; letter-spacing: -0.02em; }
+  .hero p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+  .metric {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px 20px;
+  }
+  .metric-val { font-size: 1.55rem; font-weight: 800; color: var(--accent); }
+  .metric-label { font-size: 0.84rem; color: var(--muted); margin-top: 4px; }
+  h2.sec-title {
+    font-size: 1.25rem;
+    margin: 30px 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .phase-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 14px;
+  }
+  .phase-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+  .phase-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+  .phase-tag { color: var(--gold); font-weight: 800; font-size: 0.82rem; }
+  .ok-tag { color: var(--green); font-size: 0.78rem; font-weight: 700; }
+  .phase-card h3 { margin: 0 0 6px; font-size: 1rem; }
+  .phase-card p { margin: 0; font-size: 0.86rem; color: var(--muted); }
+
+  /* Copyable Code / Prompt Tabs */
+  .code-panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  .code-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    gap: 8px;
+  }
+  .tab-list { display: flex; flex-wrap: wrap; gap: 6px; }
+  .ctab {
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--text);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .ctab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  pre.code-body {
+    margin: 0;
+    padding: 18px 20px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.82rem;
+    line-height: 1.55;
+    white-space: pre-wrap;
+    word-break: break-word;
+    max-height: 460px;
+    overflow-y: auto;
+    color: var(--text);
+  }
+
+  /* Resource Tables */
+  .res-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 16px;
+  }
+  .res-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 18px 20px;
+  }
+  .res-box h3 { margin: 0 0 12px; font-size: 1rem; color: var(--gold); }
+  .res-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.84rem;
+  }
+  .res-item:last-child { border-bottom: none; }
+  .res-item a { color: var(--accent); text-decoration: none; font-weight: 700; }
+  .res-item a:hover { text-decoration: underline; }
+  .res-desc { color: var(--muted); font-size: 0.78rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <div class="brand">
+      <span>📦 Pirates</span>
+      <span class="pill-badge">Production &amp; Reproduction Hub</span>
+    </div>
+    <nav class="nav">
+      <a class="btn primary" href="index.html">📖 읽기 웹사이트 (500장면)</a>
+      <a class="btn" href="consistency.html">🎭 캐릭터·배경 바이블 (46종)</a>
+      <a class="btn" href="https://github.com/kingspledu/pirates-reader" target="_blank" rel="noopener">💻 GitHub 저장소 ↗</a>
+      <button class="btn" id="themeToggle">☀️ 라이트</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Magic Tree House Fact Tracker: <em>Pirates</em> — 전체 제작 기록 &amp; 100% 재현 허브</h1>
+    <p>원본 스캔 PDF 113쪽 좌우 보정·직접 시각 판독부터 46종 캐릭터·배경 일관성 바이블, 10계정 3×2(1:1) 워터마크 격리 고속 파이프라인, 500장면 시네마틱 실사 삽화, 풀세트 가로모드 리더까지 모든 산출물·프롬프트·스크립트·데이터를 한곳에 공개합니다.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="index.html">📖 가로모드 리더 바로 체험하기</a>
+      <a class="btn" href="consistency.html">🎭 캐릭터 24명 · 키 비교 2종 · 배경 20곳 보기</a>
+      <a class="btn" href="data/historical_accuracy_guide.md" target="_blank">📜 해적 황금기 역사 고증 바이블</a>
+      <a class="btn" href="docs/flow_pipeline_v4.md" target="_blank">⚡ 생성 지침 v4 원문</a>
+    </div>
+  </section>
+
+  <section class="metrics">
+    <div class="metric">
+      <div class="metric-val">113쪽 → 30쪽 복원</div>
+      <div class="metric-label">좌우 뒤바뀐 15쌍 + 90° 회전 13쪽 시각 보정 완료</div>
+    </div>
+    <div class="metric">
+      <div class="metric-val">46종 (1600×900)</div>
+      <div class="metric-label">캐릭터 24 · 키 비교 2 · 배경 4뷰 20 일관성 시트</div>
+    </div>
+    <div class="metric">
+      <div class="metric-val">500 / 500 (1:1)</div>
+      <div class="metric-label">483 본문 문장 + 17 전면 삽화 (640×640 · 누락 0건)</div>
+    </div>
+    <div class="metric">
+      <div class="metric-val">0% / 0% / 0건</div>
+      <div class="metric-label">워터마크 침범 · 연속 동일 화각 · 본문 빈 페이지</div>
+    </div>
+  </section>
+
+  <h2 class="sec-title">🧭 6단계 제작 파이프라인 요약</h2>
+  <section class="phase-grid">
+    <div class="phase-card">
+      <div class="phase-head"><span class="phase-tag">PHASE 0</span><span class="ok-tag">✓ 100% 검증</span></div>
+      <h3>PDF 좌우 보정 &amp; 시각 검증</h3>
+      <p>113쪽 전체를 직접 시각 점검해 좌우가 뒤바뀐 15쌍(30쪽)과 90° 회전 13쪽을 실제 책 순서·문장 연결·목차 기준으로 복원하고 <code>page_order_map.json</code>에 기록했습니다.</p>
+    </div>
+    <div class="phase-card">
+      <div class="phase-head"><span class="phase-tag">PHASE 1</span><span class="ok-tag">✓ 100% 검증</span></div>
+      <h3>원문 전수 시각 판독 &amp; 역사 고증 바이블</h3>
+      <p>OCR 없이 5개 병렬 시각 판독으로 113쪽 원문을 <code>book_text.json</code>으로 구축하고, 바이킹 뿔 없는 투구·17~18세기 실제 선원복·시대별 범선·단발 플린트락 7대 고증 규칙을 수립했습니다.</p>
+    </div>
+    <div class="phase-card">
+      <div class="phase-head"><span class="phase-tag">PHASE 2</span><span class="ok-tag">✓ 우선 배포</span></div>
+      <h3>전체 캐릭터·모든 배경 일관성 사이트</h3>
+      <p>Aside 로그인 구글 계정 10개(<code>/u/0/~/u/9/</code>)로 24명 캐릭터 턴어라운드, 2종 키 비교 라인업(188cm→122cm), 20곳 배경 4뷰 시트를 생성·시각 검수하고 <code>consistency.html</code>로 우선 배포했습니다.</p>
+    </div>
+    <div class="phase-card">
+      <div class="phase-head"><span class="phase-tag">PHASE 3</span><span class="ok-tag">✓ 500/500 완주</span></div>
+      <h3>3×2(1:1) 고속 생성 · 시네마틱 화각 · 자동 분할</h3>
+      <p>16:9 캔버스 좌측 84% 3열×2행(6패널 1:1) + 우측 16% 순백 워터마크 여백 규격과 8종 시네마틱 화각(연속 중복 0%)을 적용해 483문장 + 17전면 삽화 총 500장을 640×640 1:1로 완주했습니다.</p>
+    </div>
+    <div class="phase-card">
+      <div class="phase-head"><span class="phase-tag">PHASE 4</span><span class="ok-tag">✓ 풀세트 구현</span></div>
+      <h3>가로모드 몰입형 읽기 웹사이트</h3>
+      <p><code>[페이지 | 가로모드 | 스크롤 | 전체화면]</code>, 좌측 고정 1:1 삽화(핀치줌 1×~4×·더블탭 2.2×), 우측 독립 스크롤(최대 70pt), 플로팅 메뉴, 클릭 단어카드(0.8×~8.0×), TTS 오디오, 원본 스캔 대조를 구현했습니다.</p>
+    </div>
+    <div class="phase-card">
+      <div class="phase-head"><span class="phase-tag">PHASE 5</span><span class="ok-tag">✓ HTTP 200 확인</span></div>
+      <h3>전수 픽셀·URL QA &amp; GitHub Pages 공개 배포</h3>
+      <p>502장 전원 640×640 1:1 비율·여백/구분선 침범 0건·HTTP 200 응답을 확인하고, <code>?v=500</code> 캐시 갱신과 본 재현 허브까지 공개 배포했습니다.</p>
+    </div>
+  </section>
+
+  <h2 class="sec-title">📋 바로 복사해서 재현하는 마스터 지침 &amp; 자동화 코드</h2>
+  <section class="code-panel">
+    <div class="code-tabs">
+      <div class="tab-list">
+        <button class="ctab active" data-doc="v4">⚡ 생성 지침 v4 (결정판)</button>
+        <button class="ctab" data-doc="v3">📌 생성 지침 v3</button>
+        <button class="ctab" data-doc="runner">🤖 Aside 10계정 JS 러너</button>
+        <button class="ctab" data-doc="history">⚔️ 역사 고증 바이블</button>
+      </div>
+      <button class="btn primary" id="copyCodeBtn">📋 현재 내용 복사</button>
+    </div>
+    <pre class="code-body" id="codeViewer">불러오는 중...</pre>
+  </section>
+
+  <h2 class="sec-title">🗂️ 전체 재현 리소스 · 데이터 · 스크립트 디렉토리</h2>
+  <section class="res-grid">
+    <div class="res-box">
+      <h3>📊 검증된 데이터셋 &amp; 프롬프트 (data/ · docs/)</h3>
+      <div class="res-item"><div><a href="data/page_order_map.json" target="_blank">data/page_order_map.json</a><div class="res-desc">113쪽 PDF→책 순서 보정 매핑 (좌우 15쌍 + 회전 13쪽)</div></div><span>JSON</span></div>
+      <div class="res-item"><div><a href="data/book_text.json" target="_blank">data/book_text.json</a><div class="res-desc">113쪽 원문 전수 시각 판독 JSON (본문·사이드바·캡션)</div></div><span>JSON</span></div>
+      <div class="res-item"><div><a href="data/characters.json" target="_blank">data/characters.json</a><div class="res-desc">전체 캐릭터 24명 신장(cm)·고증 노트·영문 고정 토큰</div></div><span>JSON</span></div>
+      <div class="res-item"><div><a href="data/backgrounds.json" target="_blank">data/backgrounds.json</a><div class="res-desc">전체 배경 20곳 시대·건축 고증·영문 고정 토큰</div></div><span>JSON</span></div>
+      <div class="res-item"><div><a href="data/scenes.json" target="_blank">data/scenes.json</a><div class="res-desc">전체 500장면 매핑 + 8종 시네마틱 화각(연속 중복 0%)</div></div><span>JSON</span></div>
+      <div class="res-item"><div><a href="data/historical_accuracy_guide.md" target="_blank">data/historical_accuracy_guide.md</a><div class="res-desc">해적 황금기 9대 필수 고증 규칙 &amp; 다단계 QA 프로토콜</div></div><span>MD</span></div>
+      <div class="res-item"><div><a href="data/consistency_prompts.json" target="_blank">data/consistency_prompts.json</a><div class="res-desc">46종 일관성 시트(캐릭터 24·라인업 2·배경 20) 완성 프롬프트</div></div><span>JSON</span></div>
+      <div class="res-item"><div><a href="data/scene_sheets_3x2.json" target="_blank">data/scene_sheets_3x2.json</a><div class="res-desc">3×2(6패널 1:1 + 우측 16% 순백 여백) 시트 프롬프트</div></div><span>JSON</span></div>
+      <div class="res-item"><div><a href="docs/flow_pipeline_v4.md" target="_blank">docs/flow_pipeline_v4.md</a><div class="res-desc">v4 무중단 10계정 3×2 고속 파이프라인 지침 (Flow 정리 포함)</div></div><span>MD</span></div>
+      <div class="res-item"><div><a href="docs/aside_flow_runner_v4.js" target="_blank">docs/aside_flow_runner_v4.js</a><div class="res-desc">Aside REPL용 10계정 로테이션 + SHA-256 중복 차단 러너</div></div><span>JS</span></div>
+    </div>
+
+    <div class="res-box">
+      <h3>🐍 자동화 · 분할 · QA 파이썬 스크립트 (scripts/)</h3>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/pirates-reader/blob/main/scripts/fix_pdf_pages.py" target="_blank">scripts/fix_pdf_pages.py</a><div class="res-desc">PDF 좌우 15쌍 복원·회전 13쪽 보정 및 검증 시트 생성</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/pirates-reader/blob/main/scripts/merge_and_analyze.py" target="_blank">scripts/merge_and_analyze.py</a><div class="res-desc">5개 청크 113쪽 병합 및 문장·인물·배경 통계 분석</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/pirates-reader/blob/main/scripts/build_consistency_prompts.py" target="_blank">scripts/build_consistency_prompts.py</a><div class="res-desc">46종 일관성 시트 프롬프트 빌더</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/pirates-reader/blob/main/scripts/convert_consistency_jpg.py" target="_blank">scripts/convert_consistency_jpg.py</a><div class="res-desc">Flow WebP 원본 → 웹 최적화 JPEG 일괄 변환</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/pirates-reader/blob/main/scripts/build_scene_prompts.py" target="_blank">scripts/build_scene_prompts.py</a><div class="res-desc">문장 1:1 매핑 + 8종 시네마틱 화각(연속 중복 0% 검증)</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/pirates-reader/blob/main/scripts/sanitize_prompts.py" target="_blank">scripts/sanitize_prompts.py</a><div class="res-desc">전투·무기 정책 필터 유발 어휘 다큐멘터리 사전 치환</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/pirates-reader/blob/main/scripts/build_3x2_remaining.py" target="_blank">scripts/build_3x2_remaining.py</a><div class="res-desc">3열×2행(좌측 84% 6패널 1:1 + 우측 16% 순백 여백) 빌더</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/pirates-reader/blob/main/scripts/auto_crop_3x2.py" target="_blank">scripts/auto_crop_3x2.py</a><div class="res-desc">가로 91% 역스캔 여백 절단 + 3×2 흰 구분선 감지 640×640 분할</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/pirates-reader/blob/main/scripts/build_reader_data.py" target="_blank">scripts/build_reader_data.py</a><div class="res-desc">리더 JS 번들·한국어 단어장·113쪽 스캔 썸네일 생성</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/pirates-reader/blob/main/scripts/deep_audit.py" target="_blank">scripts/deep_audit.py</a><div class="res-desc">500장면 Git 반영·빈 페이지·여백/구분선 침범 전수 자동 QA</div></div><span>PY</span></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const themeBtn = document.getElementById('themeToggle');
+const saved = localStorage.getItem('pr_hub_theme') || 'dark';
+document.documentElement.setAttribute('data-theme', saved);
+themeBtn.textContent = saved === 'dark' ? '☀️ 라이트' : '🌙 다크';
+themeBtn.onclick = () => {
+  const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', next);
+  localStorage.setItem('pr_hub_theme', next);
+  themeBtn.textContent = next === 'dark' ? '☀️ 라이트' : '🌙 다크';
+};
+
+const DOC_URLS = {
+  v4: 'docs/flow_pipeline_v4.md',
+  v3: 'docs/flow_pipeline_v3.md',
+  runner: 'docs/aside_flow_runner_v4.js',
+  history: 'data/historical_accuracy_guide.md'
+};
+const cache = {};
+const viewer = document.getElementById('codeViewer');
+
+async function loadDoc(key) {
+  document.querySelectorAll('.ctab').forEach(b => b.classList.toggle('active', b.dataset.doc === key));
+  if (cache[key]) { viewer.textContent = cache[key]; return; }
+  viewer.textContent = '불러오는 중...';
+  try {
+    const r = await fetch(DOC_URLS[key] + '?v=500');
+    const txt = await r.text();
+    cache[key] = txt;
+    viewer.textContent = txt;
+  } catch (e) {
+    viewer.textContent = '파일을 불러오지 못했습니다: ' + DOC_URLS[key];
+  }
+}
+
+document.querySelectorAll('.ctab').forEach(b => {
+  b.onclick = () => loadDoc(b.dataset.doc);
+});
+document.getElementById('copyCodeBtn').onclick = function() {
+  navigator.clipboard.writeText(viewer.textContent).then(() => {
+    const old = this.textContent;
+    this.textContent = '✓ 복사 완료!';
+    setTimeout(() => (this.textContent = old), 1500);
+  });
+};
+
+loadDoc('v4');
+</script>
+</body>
+</html>
