@@ -304,6 +304,27 @@
     cursor: pointer;
     box-shadow: 0 6px 20px rgba(0,0,0,0.14);
   }
+  .sentence-ref-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+    line-height: 1.35;
+    letter-spacing: -0.01em;
+  }
+  .spread-verse-ref {
+    margin-bottom: 14px;
+    text-align: left;
+  }
+
   .scene-text {
     font-size: var(--font-size);
     line-height: var(--line-height);
@@ -596,6 +617,31 @@ function renderClickableText(text) {
   });
 }
 
+function getOrigPage(sc) {
+  return (sc && sc.orig_page != null) ? sc.orig_page : (sc ? sc.book_page : 1);
+}
+function formatChapterLabel(ch) {
+  if (!ch) return '원본 본문';
+  let s = String(ch).replace(/\s*\(pp?\.[^)]*\)/gi, '').trim();
+  const m1 = s.match(/^Chapter\s+(\d+)\s*[:.-]?\s*(.*)$/i);
+  if (m1) return `Ch.${m1[1]} · ${m1[2].trim()}`;
+  const m2 = s.match(/^(\d+)\.\s*(.+)$/);
+  if (m2) return `Ch.${m2[1]} · ${m2[2].trim()}`;
+  if (/^Front Matter$/i.test(s)) return '프롤로그 (Front Matter)';
+  if (/^Dear Readers$/i.test(s)) return '프롤로그 (Dear Readers)';
+  return s;
+}
+function renderSentenceRefBadge(sc) {
+  const chLabel = formatChapterLabel(sc.chapter);
+  const pNum = getOrigPage(sc);
+  return `<div class="sentence-ref-badge">📖 ${chLabel} · 원본 ${pNum}쪽 (p.${pNum}) · 문장 #${sc.index}</div>`;
+}
+function renderPageRefBadge(p) {
+  const chLabel = formatChapterLabel(p.chapter);
+  const pLabel = p.orig_page_range ? p.orig_page_range : `p.${p.book_page}`;
+  return `<div class="sentence-ref-badge">📖 ${chLabel} · 원본 ${pLabel}</div>`;
+}
+
 function getSceneImg(sc) {
   return MANIFEST[sc.scene_id] || null;
 }
@@ -657,11 +703,11 @@ function render() {
         </div>
         <div class="spread-right">
           <div class="spread-meta-bar">
-            <span><strong>Scene ${sc.index} / ${DATA.scenes.length}</strong> · ${sc.chapter}</span>
-            <span>Page ${sc.book_page}</span>
+            <span><strong>Scene ${sc.index} / ${DATA.scenes.length}</strong> · ${formatChapterLabel(sc.chapter)}</span>
+            <span>원본 ${getOrigPage(sc)}쪽 (p.${getOrigPage(sc)})</span>
           </div>
           <div class="spread-verse-wrap">
-            <div class="spread-verse-inner">${renderClickableText(sc.text)}</div>
+            <div class="spread-verse-inner"><div class="spread-verse-ref">${renderSentenceRefBadge(sc)}</div>${renderClickableText(sc.text)}</div>
           </div>
           <div class="spread-hint">
             <span>단어를 클릭하면 뜻과 발음이 표시됩니다</span>
@@ -670,7 +716,7 @@ function render() {
         </div>
       </div>
     `;
-    document.getElementById('progressLabel').textContent = `Scene ${sc.index} / ${DATA.scenes.length} (p.${sc.book_page})`;
+    document.getElementById('progressLabel').textContent = `Scene ${sc.index} / ${DATA.scenes.length} · ${formatChapterLabel(sc.chapter)} · p.${getOrigPage(sc)}`;
     resetZoom();
     attachZoomAndSwipe();
   } else if (state.mode === 'page') {
@@ -692,11 +738,12 @@ function render() {
             return `
               <div class="scene-block">
                 ${img ? `<img class="scene-inline-img" src="${img}" alt="${sc.scene_id}" onclick="jumpToLandscape(${sc.index - 1})" />` : ''}
+                ${renderSentenceRefBadge(sc)}
                 <div class="scene-text">${renderClickableText(sc.text)}</div>
               </div>
             `;
           }).join('') : `
-            ${p.body_paragraphs.length ? p.body_paragraphs.map(para => `<p class="scene-text">${renderClickableText(para)}</p>`).join('') : ''}
+            ${p.body_paragraphs.length ? p.body_paragraphs.map(para => `<div class="scene-block">${renderPageRefBadge(p)}<p class="scene-text" style="margin:0;">${renderClickableText(para)}</p></div>`).join('') : ''}
             <img class="scan-img" style="max-width:440px;margin:14px auto;display:block;" src="${p.scan}" alt="Book page ${p.book_page}" />
           `}
           ${p.sidebars.map(sb => `<div class="sidebar-box"><strong>${sb.speaker || 'Fact Note'}:</strong> ${renderClickableText(sb.text || String(sb))}</div>`).join('')}
@@ -725,7 +772,8 @@ function render() {
                 return `
                   <div class="scene-block">
                     ${img ? `<img loading="lazy" class="scene-inline-img" src="${img}" alt="${sc.scene_id}" onclick="jumpToLandscape(${sc.index - 1})" />` : ''}
-                    <div class="scene-text">${renderClickableText(sc.text)}</div>
+                    ${renderSentenceRefBadge(sc)}
+                <div class="scene-text">${renderClickableText(sc.text)}</div>
                   </div>
                 `;
               }).join('')}
