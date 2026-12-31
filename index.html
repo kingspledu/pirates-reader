@@ -14,9 +14,9 @@
     --border: #dcd5c5;
     --accent: #1b5e7a;
     --accent-soft: rgba(27, 94, 122, 0.12);
-    --font-size: 20pt;
+    --font-size: 36pt;
     --line-height: 1.65;
-    --vocab-scale: 1.0;
+    --vocab-scale: 3.4;
   }
   [data-theme="sepia"] {
     --bg: #efe5cf;
@@ -522,16 +522,16 @@
       </div>
     </div>
     <div class="setting-row">
-      <span>글자 크기 (<strong id="fontSizeVal">20pt</strong>)</span>
-      <input type="range" id="fontSizeRange" min="14" max="70" step="1" value="20" style="width:180px;" />
+      <span>글자 크기 (<strong id="fontSizeVal">36pt</strong>)</span>
+      <input type="range" id="fontSizeRange" min="14" max="70" step="1" value="36" style="width:180px;" />
     </div>
     <div class="setting-row">
       <span>줄 간격 (<strong id="lineHeightVal">1.65</strong>)</span>
       <input type="range" id="lineHeightRange" min="1.2" max="2.4" step="0.05" value="1.65" style="width:180px;" />
     </div>
     <div class="setting-row">
-      <span>단어카드 크기 (<strong id="vocabScaleVal">1.0×</strong>)</span>
-      <input type="range" id="vocabScaleRange" min="0.8" max="8.0" step="0.2" value="1.0" style="width:180px;" />
+      <span>단어카드 크기 (<strong id="vocabScaleVal">3.4×</strong>)</span>
+      <input type="range" id="vocabScaleRange" min="0.8" max="8.0" step="0.2" value="3.4" style="width:180px;" />
     </div>
     <div class="setting-row">
       <span>오디오 자동 넘김</span>
@@ -566,10 +566,10 @@ let state = {
   pageNum: parseInt(localStorage.getItem('pr_page') || '10', 10),
   showArt: true,
   playing: false,
-  theme: localStorage.getItem('pr_reader_theme') || 'paper',
-  fontSize: parseInt(localStorage.getItem('pr_font_pt') || '20', 10),
-  lineHeight: parseFloat(localStorage.getItem('pr_lh') || '1.65'),
-  vocabScale: parseFloat(localStorage.getItem('pr_vscale') || '1.0'),
+  theme: localStorage.getItem('pr_reader_theme_v2') || 'paper',
+  fontSize: parseInt(localStorage.getItem('pr_font_pt_v2') || '36', 10),
+  lineHeight: parseFloat(localStorage.getItem('pr_lh_v2') || '1.65'),
+  vocabScale: parseFloat(localStorage.getItem('pr_vscale_v2') || '3.4'),
   zoom: 1,
   panX: 0,
   panY: 0,
@@ -602,7 +602,7 @@ function applySettings() {
   document.getElementById('vocabScaleVal').textContent = state.vocabScale.toFixed(1) + '×';
   document.getElementById('vocabScaleRange').value = state.vocabScale;
 }
-function setTheme(t) { state.theme = t; localStorage.setItem('pr_reader_theme', t); applySettings(); }
+function setTheme(t) { state.theme = t; localStorage.setItem('pr_reader_theme_v2', t); applySettings(); }
 applySettings();
 
 // Tokenize text into clickable words (preserving *italics*)
@@ -1046,17 +1046,17 @@ document.getElementById('searchInput').oninput = function() {
 document.getElementById('settingsBtn').onclick = () => document.getElementById('settingsModal').classList.add('open');
 document.getElementById('fontSizeRange').oninput = function() {
   state.fontSize = parseInt(this.value, 10);
-  localStorage.setItem('pr_font_pt', String(state.fontSize));
+  localStorage.setItem('pr_font_pt_v2', String(state.fontSize));
   applySettings();
 };
 document.getElementById('lineHeightRange').oninput = function() {
   state.lineHeight = parseFloat(this.value);
-  localStorage.setItem('pr_lh', String(state.lineHeight));
+  localStorage.setItem('pr_lh_v2', String(state.lineHeight));
   applySettings();
 };
 document.getElementById('vocabScaleRange').oninput = function() {
   state.vocabScale = parseFloat(this.value);
-  localStorage.setItem('pr_vscale', String(state.vocabScale));
+  localStorage.setItem('pr_vscale_v2', String(state.vocabScale));
   applySettings();
 };
 
